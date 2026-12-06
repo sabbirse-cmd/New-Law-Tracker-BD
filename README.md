@@ -1,4 +1,4 @@
-# New Law Tracker BD
+# Law and Policy Tracker for Running Government
 
 A public tracker of laws, ordinances, bills, policies and major programmes proposed or approved by Bangladesh's BNP government since 17 February 2026, plus major Bangladesh Bank policies, with:
 
