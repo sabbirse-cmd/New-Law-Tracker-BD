@@ -1,0 +1,1601 @@
+{
+  "title": "BNP Government Laws & Policies Tracker",
+  "coverage_start": "2026-02-17",
+  "last_updated": "2026-12-06",
+  "notes": "Tracks laws, ordinances, bills, policies and major programmes proposed or approved by the BNP government (PM Tarique Rahman, sworn in 17 Feb 2026). Opposition = Jamaat-e-Islami-led 11-party alliance in parliament (incl. NCP, Khelafat Majlis) and other non-government parties. Opposition feedback is as reported in news or public posts; 'No opposition reaction found' means none was found in searches, not that none exists. Bangladesh Bank (the central bank) items are included because they set major economic policy; BB is legally a separate authority from the cabinet.",
+  "policies": [
+    {
+      "id": "P001",
+      "name": "Agricultural loan waiver (up to Tk 10,000 incl. interest)",
+      "type": "Policy decision / Programme",
+      "status": "Being implemented",
+      "first_action_date": "2026-02-26",
+      "latest_action_date": "2026-06-11",
+      "latest_action": "Funds earmarked in FY2026-27 budget",
+      "ministry": "Finance Division / Ministry of Agriculture",
+      "users": "About 1.2 million small and marginal farmers with crop, fisheries or livestock loans up to Tk 10,000",
+      "summary": "First cabinet meeting decided to write off farm loans up to Tk 10,000 together with all accrued interest (about Tk 1,550 crore in total), in line with the BNP manifesto.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/agriculture/404201/cabinet-approves-waiver-of-agricultural-loans-up",
+      "opposition_feedback": "No opposition party statement against it found. Editorials (e.g. Financial Express) welcomed it but warned that waivers can encourage wilful default and make banks cautious about lending to farmers.",
+      "opposition_parties": "None found",
+      "opposition_sources": "https://thefinancialexpress.com.bd/editorial/agri-loan-waiver-and-the-questions-it-raises",
+      "other_sources": "https://www.bssnews.net/news-flash/364125 | https://en.prothomalo.com/bangladesh/h3u5n64a93",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "No official circular found online yet — cabinet decision of 26 Feb 2026 (see news link)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P002",
+      "name": "Family Card (monthly cash support for women-led poor households)",
+      "type": "Social protection programme",
+      "status": "Being implemented (expanded rollout)",
+      "first_action_date": "2026-02-24",
+      "latest_action_date": "2026-12-02",
+      "latest_action": "PM launched expanded nationwide rollout from Kushtia",
+      "ministry": "Ministry of Social Welfare",
+      "users": "Extreme-poor, poor and lower-middle-income families; payment goes to the senior woman of the household (Tk 2,500/month). Long-term target: about 2 crore families",
+      "summary": "Pilot launched 10 Mar 2026 for 37,567 women-led households in 14 upazilas; Tk 2,500 per month paid by G2P into bank/mobile accounts. Guideline envisions turning it into a universal social ID. Expanded rollout began 2 Dec 2026.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/dhaka/405125/pm-tarique-launches-family-card-program-for",
+      "opposition_feedback": "Jamaat Ameer Shafiqur Rahman called it a 'charitable handout' that could feed extortion (campaign, Jan 2026). NCP's Nahid Islam said the poor want safety and dignity, not promises. NCP MP Hasnat Abdullah (Oct 2026) alleged irregularities: use of Direct Procurement Method, high card cost, a Tk 2,010 crore database that existing systems could provide, and misuse of military logos. Jamaat units alleged political favouritism in recruiting Family Card enumerators (e.g. memorandum in Gangni, Meherpur).",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://en.prothomalo.com/bangladesh/politics/2w439nzi9p | https://thefinancialexpress.com.bd/national/politics/ncp-chief-nahid-criticises-bnps-family-card-promise-urges-voters-to-prioritise-justice | https://www.dailywaadaa.com/bangladesh/2026/10/21/hasnat-questions-if-pm-can-openly-announce-intelligence-surveillance-of-opposition-likens-it-to-hasina-era | https://tob.news/recruitment-for-family-card-nepotism-claims-protests-roil-rollout/",
+      "other_sources": "https://www.bssnews.net/district/452665 | https://online-d11.thedailystar.net/news/bangladesh/politics/news/family-card-pilot-cover-40000-households-4123341",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://familycard.gov.bd/family-card-guidelin/",
+      "official_source": "Ministry of Social Welfare — Family Card Piloting Implementation Guideline 2026 (familycard.gov.bd)",
+      "official_links_more": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-msw/2026/5/3a517894-0537-47ec-bf29-9f06b38baa40.pdf | https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/60743"
+    },
+    {
+      "id": "P003",
+      "name": "Farmer Card (Krishak Card)",
+      "type": "Agricultural support programme",
+      "status": "Being implemented",
+      "first_action_date": "2026-04-14",
+      "latest_action_date": "2026-12-05",
+      "latest_action": "Distributed with Family Cards at PM's Gaibandha programme",
+      "ministry": "Ministry of Agriculture",
+      "users": "Small and marginal farmers (digital card for subsidies, credit and insurance)",
+      "summary": "Digital card bringing farmers under direct subsidy, loan and insurance support. Distribution started in April 2026; government says small and marginal farmers are the primary beneficiaries.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/nation/407748/law-minister-no-scope-for-political-bias-in",
+      "opposition_feedback": "NCP MP Hasnat Abdullah alleged corruption and irregularities in the Family Card and Farmer Card projects (procurement by DPM, card and database costs, military logos on cards). Law Minister responded there is no scope for political bias in distribution.",
+      "opposition_parties": "NCP",
+      "opposition_sources": "https://www.dailywaadaa.com/bangladesh/2026/10/21/hasnat-questions-if-pm-can-openly-announce-intelligence-surveillance-of-opposition-likens-it-to-hasina-era",
+      "other_sources": "https://www.dhakatribune.com/bangladesh/426740/pm-tarique-promises-second-jamuna-bridge-40",
+      "reliability": "Multiple outlets (start date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://dae.taltali.barguna.gov.bd/pages/notices/6a81399f703a9fcbdda68cf6",
+      "official_source": "Dept. of Agricultural Extension — Farmer Card (Krishak Card) Policy notice, 14 Aug 2026",
+      "official_links_more": "https://moa.gov.bd/pages/news/%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AF%E0%A7%81%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87-u0s5hr-69e0769061b1833fcd14141d"
+    },
+    {
+      "id": "P004",
+      "name": "Monthly honorarium for imams, muezzins, khadems and leaders of other faiths",
+      "type": "Welfare programme",
+      "status": "Being implemented",
+      "first_action_date": "2026-02-21",
+      "latest_action_date": "2026-09-06",
+      "latest_action": "Ministry of Religious Affairs issued the honorarium policy 2026 on 6 Sep 2026",
+      "ministry": "Ministry of Religious Affairs / PMO cell",
+      "users": "Imams, muezzins, khadems of mosques; priests, temple caretakers, Buddhist monastery heads, church pastors",
+      "summary": "Launched 14 Mar 2026 (pilot: Tk 5,000 imam, Tk 3,000 muezzin, Tk 2,000 khadem per month). FY2026-27 budget allocates about Tk 1,081-1,100 crore to expand it to over 86,000 institutions.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/government-affairs/405420/pm-tarique-rahman-launches-honorarium-program-for",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.bssnews.net/news/411771 | https://en.prothomalo.com/bangladesh/v7ames86gc",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://mora.gov.bd/pages/notices/%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6-%E0%A6%93-%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A7%9F-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%B0%E0%A6%A4-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A3-%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-631foo-6a9e48ec09dad0dd3621a071",
+      "official_source": "Ministry of Religious Affairs — Honorarium and Welfare Support Policy 2026 for persons working at mosques and other places of worship (notice, 6 Sep 2026)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P005",
+      "name": "180-day priority action plan",
+      "type": "Government policy agenda",
+      "status": "Announced",
+      "first_action_date": "2026-02-19",
+      "latest_action_date": "2026-02-19",
+      "latest_action": "Announced; all ministries told to plan within 180 days",
+      "ministry": "Prime Minister's Office (all ministries)",
+      "users": "General public",
+      "summary": "Priority plan focused on law and order, controlling prices of essentials, utility supply, public transport, anti-corruption and a 'Bangladesh First' foreign policy.",
+      "details_link": "https://aninews.in/news/world/asia/bangladesh-pm-tarique-rahman-outlines-180-day-priority-plan20260219113253/",
+      "opposition_feedback": "No specific opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://openthemagazine.com/world/from-price-control-to-public-safety-inside-bangladesh-pm-tarique-rahmans-180-day-action-plan",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "No official document — policy announcement (see news link)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P006",
+      "name": "Anti-Terrorism (Amendment) Act, 2026",
+      "type": "Act (ratifies interim ordinance)",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-04-08",
+      "latest_action_date": "2026-04-08",
+      "latest_action": "Passed by Jatiya Sangsad unchanged from the 2025 ordinance",
+      "ministry": "Ministry of Home Affairs",
+      "users": "Banned organisations and their members (incl. Awami League activities); law enforcement agencies",
+      "summary": "Lets the government ban not only an entity but also its activities and propaganda; keeps the legal basis for the ban on Awami League activities.",
+      "details_link": "https://en.prothomalo.com/bangladesh/ztbm7o8ib4",
+      "opposition_feedback": "Opposition Leader Shafiqur Rahman objected to procedure, saying they got the comparison sheet only minutes before and could not read it. No objection to the ban itself was reported.",
+      "opposition_parties": "Jamaat-e-Islami",
+      "opposition_sources": "https://en.prothomalo.com/bangladesh/ztbm7o8ib4",
+      "other_sources": "https://www.bssnews.net/js-session/375685",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1657.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 28 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P007",
+      "name": "Supreme Court Judges Appointment (Repeal) Act & Supreme Court Secretariat (Repeal) Act, 2026",
+      "type": "Act (repeals interim ordinances)",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-04-06",
+      "latest_action_date": "2026-04-09",
+      "latest_action": "Passed by voice vote",
+      "ministry": "Ministry of Law, Justice and Parliamentary Affairs",
+      "users": "Higher judiciary, judge candidates, litigants",
+      "summary": "Repealed the 2025 ordinance that created a Supreme Judicial Appointment Council, and the ordinances creating an independent Supreme Court Secretariat. Judge appointment reverts to the earlier constitutional process with no separate law.",
+      "details_link": "https://www.tbsnews.net/node/1407041",
+      "opposition_feedback": "Strong objection and walkout on 9 Apr. Shafiqur Rahman called the day's laws 'anti-people and anti-democratic', said BNP was heading down the same path of fascism, and accused the government of undermining the Supreme Court and judicial independence. Legal experts also criticised the repeal.",
+      "opposition_parties": "Jamaat-e-Islami; NCP; 11-party alliance",
+      "opposition_sources": "https://www.thedailystar.net/news/the-parliament-watch/parliament/news/bnp-heading-down-the-same-path-fascism-jamaat-ameer-4147861 | https://www.thedailystar.net/news/bangladesh/news/judiciary-nhrc-reforms-rolled-back-4148096",
+      "other_sources": "https://bdnews24.com/bangladesh/4d038d660493",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1677.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 48 of 2026, with gazetted copy",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1676.html (Supreme Court Secretariat (Repeal) Act, Act No. 47 of 2026)"
+    },
+    {
+      "id": "P008",
+      "name": "National Human Rights Commission (Repeal and Reinstatement) Act, 2026",
+      "type": "Act (repeals interim ordinance)",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-04-06",
+      "latest_action_date": "2026-04-09",
+      "latest_action": "Passed; 2009 NHRC Act reinstated",
+      "ministry": "Ministry of Law, Justice and Parliamentary Affairs",
+      "users": "National Human Rights Commission; victims of rights violations",
+      "summary": "Repealed the interim government's NHRC ordinance and restored the 2009 Act (later replaced by the NHRC Act 2026 — see P019).",
+      "details_link": "https://www.thedailystar.net/news/bangladesh/news/judiciary-nhrc-reforms-rolled-back-4148096",
+      "opposition_feedback": "Opposed by the opposition bench; part of the 9 Apr walkout over 'anti-people' bills. NCP MP Hasnat Abdullah spoke against the bill in the House.",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://www.thedailystar.net/news/the-parliament-watch/parliament/news/opposition-stages-walkout-over-anti-people-bills-parliament-4147676 | https://www.bd-pratidin.com/first-page/2026/04/10/1236900",
+      "other_sources": "",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1675.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 46 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P009",
+      "name": "Local Government amendment Acts 2026 (Municipality, Union Parishad and others) — administrators & non-party local polls",
+      "type": "Acts (ratify interim ordinances)",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-04-09",
+      "latest_action_date": "2026-04-09",
+      "latest_action": "Five local government bills passed",
+      "ministry": "Local Government Division (LGRD Ministry)",
+      "users": "Elected local government representatives, city corporations, municipalities, union parishads, voters",
+      "summary": "Allow the government to remove elected local representatives and appoint administrators, and scrap party-symbol (party-based) local elections.",
+      "details_link": "https://bdnews24.com/bangladesh/7731adcd1a12",
+      "opposition_feedback": "Opposition questioned the constitutionality of the administrator provisions and warned they could be used to suppress the opposition and undermine democracy (Jamaat MP Rashedul Islam); walked out after the Municipality bill passed. They did not oppose ending party-based local elections.",
+      "opposition_parties": "Jamaat-e-Islami; 11-party alliance",
+      "opposition_sources": "https://www.tbsnews.net/bangladesh/politics/opposition-stages-walkout-over-municipality-other-bills-parliament-1407451",
+      "other_sources": "",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1689.html",
+      "official_source": "Laws of Bangladesh — Local Government (Pourashava) (Amendment) Act, Act No. 60 of 2026; related acts in next column",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1673.html (Union Parishad, Act 44) | https://bdlaws.minlaw.gov.bd/act-1690.html (City Corporation, Act 61) | https://bdlaws.minlaw.gov.bd/act-1691.html (Upazila Parishad, Act 62) | https://bdlaws.minlaw.gov.bd/act-1688.html (Zila Parishad, Act 59)"
+    },
+    {
+      "id": "P010",
+      "name": "Review of 133 interim-government ordinances (bulk ratification / repeal)",
+      "type": "Legislative package",
+      "status": "Completed",
+      "first_action_date": "2026-03-12",
+      "latest_action_date": "2026-04-10",
+      "latest_action": "About 110 ordinances adopted (some amended), 7 repealed, 16 lapsed",
+      "ministry": "Ministry of Law / Special parliamentary committee",
+      "users": "Wide — covers labour, overseas employment, telecom, gas, energy regulation, public procurement, legal aid, organ transplant, human trafficking, foreign donations, forest laws, etc.",
+      "summary": "All ordinances issued by the Yunus interim government were placed on day one of parliament; a special committee sorted them into adopt / amend / repeal / let lapse. Bills passed include Public Procurement (Amendment), Bangladesh Labour (Amendment), Overseas Employment and Migration (Amendment), Bangladesh Telecommunication (Amendment), Human Organ Transplantation, Prevention of Human Trafficking and Smuggling of Migrants, Foreign Donations Regulation (Amendment).",
+      "details_link": "https://www.thedailystar.net/news/the-parliament-watch/parliament/news/opposition-stages-walkout-over-anti-people-bills-parliament-4147676",
+      "opposition_feedback": "Jamaat disputed repeal of the referendum ordinance and opposed 'unilateral' repeal of existing laws; walked out on 9 Apr saying it would not share responsibility for 'anti-people' bills. Commentators noted Jamaat-NCP mostly complained about late drafts rather than taking strong stands on each ordinance.",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://dailynewnation.com/news/814508 | https://en.prothomalo.com/opinion/op-ed/qxpy2f3cpu",
+      "other_sources": "https://npbnews.com/national-news/46685",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/volume-58.html",
+      "official_source": "Laws of Bangladesh — index of all Acts of 2026 (most ratify interim ordinances)",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/volume-57.html (2026 ordinances index)"
+    },
+    {
+      "id": "P011",
+      "name": "Land Use Control and Agricultural Land Protection Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-04-09",
+      "latest_action_date": "2026-04-09",
+      "latest_action": "Passed unanimously by voice vote",
+      "ministry": "Ministry of Land",
+      "users": "Farmers, landowners, developers, tobacco growers",
+      "summary": "Aims to stop loss of farmland and unplanned urbanisation; bans tobacco cultivation on land producing three or more crops a year and phases it down on one- and two-crop land.",
+      "details_link": "https://www.bssnews.net/js-session/376077",
+      "opposition_feedback": "Passed unanimously; no opposition objection reported.",
+      "opposition_parties": "None (unanimous)",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet (BSS)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1679.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 50 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P012",
+      "name": "Constitutional amendment via special parliamentary committee (July Charter implementation / proposed 18th Amendment)",
+      "type": "Constitutional amendment process",
+      "status": "In progress (committee stage)",
+      "first_action_date": "2026-04-01",
+      "latest_action_date": "2026-11-02",
+      "latest_action": "12-member committee (chair: Home Minister Salahuddin Ahmed) has held 9 meetings; govt eyes first session of 2027 for the amendment bill",
+      "ministry": "Jatiya Sangsad / Ministry of Law",
+      "users": "All citizens; political parties; state institutions",
+      "summary": "Government chose to implement the July National Charter through a normal constitutional amendment by a special parliamentary committee (formed 13 Jul 2026), following BNP's notes of dissent, instead of a separate Constitution Reform Council.",
+      "details_link": "https://www.daily-sun.com/bangladesh/906648",
+      "opposition_feedback": "The Jamaat-led 11-party alliance rejected the committee and refused to nominate members, demanding activation of the Constitution Reform Council in line with the Feb 2026 referendum; walkouts on 1 Apr and 13 Jul. NCP's Sarwar Tushar called it a 'mockery committee'; NCP Member Secretary Akhter Hossen demanded it be dissolved; Shafiqur Rahman warned amendments could later be struck down in court.",
+      "opposition_parties": "Jamaat-e-Islami; NCP; Khelafat Majlis; 11-party alliance",
+      "opposition_sources": "https://www.ajkerpatrika.com/en/politics/ajpmra5uub6gc | https://unb.com.bd/category/Politics/11-party-alliance-rejects-govts-proposal-for-constitutional-amendments/195828 | https://en.prothomalo.com/bangladesh/politics/oxbzzdkad8 | https://www.newagebd.net/post/Country/295409/opposition-stages-walkout-warns-of-street-protests",
+      "other_sources": "https://en.prothomalo.com/bangladesh/parliament/mdw7qstxam",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://www.bssnews.net/bangla/national-parliament-session/323660",
+      "official_source": "No amendment bill text yet — BSS (state news agency) report of the committee motion adopted 13 Jul 2026",
+      "official_links_more": ""
+    },
+    {
+      "id": "P013",
+      "name": "National Budget FY2026-27 & Finance Act, 2026",
+      "type": "Budget / Finance Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-06-11",
+      "latest_action_date": "2026-06-29",
+      "latest_action": "Finance Bill passed with changes",
+      "ministry": "Ministry of Finance (Finance Minister Amir Khasru Mahmud Chowdhury)",
+      "users": "All taxpayers and businesses; individual taxpayers (tax-free threshold raised)",
+      "summary": "Tk 9.38 lakh crore budget with Tk 6.95 lakh crore revenue target. Final Finance Act raised the individual tax-free limit to Tk 4 lakh (FY27-28), rising to Tk 5 lakh by FY2030-31, dropped a proposed investment-disclosure provision and VAT on imported fire bricks.",
+      "details_link": "https://www.jagonews24.com/en/biz-econ/news/93870",
+      "opposition_feedback": "Jamaat called it 'anti-people', 'loot-friendly', overly debt-dependent and the largest deficit budget ever; staged protest rallies and presented a Tk 8.39 lakh crore shadow budget. NCP said the high NBR revenue target had no realistic roadmap and NBR reform was missing. 91 opposition MPs criticised it in debate but filed no amendments to the Finance Bill.",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://online91.thedailystar.net/business/bangladesh-budget-2026-27/news/fy27-budget-unrealistic-overly-ambitious-conducive-looting-jamaat-4197091 | https://bangla.bdnews24.com/politics/656c9b65a4a8 | https://en.prothomalo.com/amp/story/bangladesh/parliament/yisfc5vqwf",
+      "other_sources": "https://bdnews24.com/budget2026-27/9675ceec5259",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1725.html",
+      "official_source": "Laws of Bangladesh — Finance Act, 2026 (Act No. 96 of 2026)",
+      "official_links_more": "https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf (Budget Speech FY2026-27) | https://bdlaws.minlaw.gov.bd/act-1726.html (Appropriation Act, Act 97)"
+    },
+    {
+      "id": "P014",
+      "name": "Gambling Prevention Act, 2026",
+      "type": "Act (draft)",
+      "status": "Passed by parliament — Act No. 98 of 2026",
+      "first_action_date": "2026-06-18",
+      "latest_action_date": "2026-07-01",
+      "latest_action": "Enacted as Act No. 98 of 2026 (Laws portal date 1 Jul 2026)",
+      "ministry": "Ministry of Home Affairs",
+      "users": "Gambling operators and players (incl. online); police",
+      "summary": "Replaces the colonial Public Gambling Act, 1867 with a modernised law to curb gambling and its social and economic harm.",
+      "details_link": "https://www.bssnews.net/news-flash/397478",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.protichhobi.com/national/news/71090/",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1727.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 98 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P015",
+      "name": "Narcotics Control (Amendment) Act & Public Examinations (Offences) (Amendment) Act, 2026",
+      "type": "Acts (draft)",
+      "status": "Passed by parliament — Acts No. 100 & 101 of 2026",
+      "first_action_date": "2026-06-18",
+      "latest_action_date": "2026-07-15",
+      "latest_action": "Enacted as Acts No. 100 and 101 of 2026 (date approximate, July 2026)",
+      "ministry": "Ministry of Home Affairs; Secondary & Higher Education Division",
+      "users": "Drug offenders and law enforcement; examinees, exam officials (question leaks/cheating)",
+      "summary": "Amendments approved at the 10th cabinet meeting to update narcotics control provisions and public-exam offence rules.",
+      "details_link": "https://www.bssnews.net/news-flash/397478",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.protichhobi.com/national/news/71090/",
+      "reliability": "Single outlet each (enactment date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1730.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 101 of 2026, with gazetted copy",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1729.html (Public Examinations (Offences) (Amendment) Act, Act No. 100 of 2026)"
+    },
+    {
+      "id": "P016",
+      "name": "Bogura University Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-06-18",
+      "latest_action_date": "2026-07-14",
+      "latest_action": "Passed by parliament",
+      "ministry": "Ministry of Education",
+      "users": "Students and researchers of Bogura and the northern region",
+      "summary": "Replaces the never-implemented Bogura Science and Technology University Act 2001 with a full general public university.",
+      "details_link": "https://unb.com.bd/category/Bangladesh/bill-passed-to-establish-fully-fledged-public-university-in-bogura/190641",
+      "opposition_feedback": "Opposition MPs proposed sending the bill for public opinion and committee scrutiny; rejected by voice vote.",
+      "opposition_parties": "Jamaat-e-Islami (opposition bench)",
+      "opposition_sources": "https://bdnews24.com/education/78854d50f383",
+      "other_sources": "https://www.bssnews.net/js-session/405622",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1732.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 103 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P017",
+      "name": "Invest Bangladesh Act, 2026",
+      "type": "Act",
+      "status": "In force",
+      "first_action_date": "2026-07-09",
+      "latest_action_date": "2026-08-20",
+      "latest_action": "Brought into force by gazette; authority began work 23 Aug",
+      "ministry": "Prime Minister's Office",
+      "users": "Local and foreign investors; staff of BIDA, BEZA, PPPA",
+      "summary": "Merges BIDA, BEZA and the PPP Authority into a single apex agency, Invest Bangladesh, with one-stop digital services (Act No. 104 of 2026).",
+      "details_link": "https://www.pppo.gov.bd/download/ppp_office/Invest_Bangladesh_Act-2026.pdf",
+      "opposition_feedback": "Opposition strongly objected to the bill being placed and passed on the same day without committee scrutiny, and said MPs were not given the required documents in time.",
+      "opposition_parties": "Jamaat-e-Islami; opposition bench",
+      "opposition_sources": "https://unb.com.bd/category/Bangladesh/parliament-passes-invest-bangladesh-bill-despite-opposition-objections/190720",
+      "other_sources": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/5702/bangladesh-establishes-a-unified-investment-promotion-agency",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1733.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 104 of 2026, with gazetted copy",
+      "official_links_more": "https://www.pppo.gov.bd/download/ppp_office/Invest_Bangladesh_Act-2026.pdf"
+    },
+    {
+      "id": "P018",
+      "name": "National Renewable Energy Development Strategy 2026-2030 & Import Policy Order 2026-2029",
+      "type": "Policy / Strategy",
+      "status": "In force (published)",
+      "first_action_date": "2026-07-09",
+      "latest_action_date": "2026-08-02",
+      "latest_action": "Strategy published by Power Division",
+      "ministry": "Power Division; Ministry of Commerce",
+      "users": "Power sector, renewable energy investors; importers",
+      "summary": "Targets 20% of electricity from renewables by 2030; new three-year import policy order.",
+      "details_link": "https://www.tbsnews.net/bangladesh/cabinet-approves-draft-invest-bangladesh-act-unify-investment-agencies-1484316",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.daily-sun.com/bangladesh/885295/cabinet-approves-draft-invest-bangladesh-act-2026",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://powerdivision.gov.bd/pages/static-pages/694032be35ce18e1c0561a07",
+      "official_source": "Power Division — National Renewable Energy Development Strategy 2026-2030 (download page)",
+      "official_links_more": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-powerdivision/2026/6/5ecd89f4-8ee0-4aae-b7ae-a5258d3c0d8c.pdf"
+    },
+    {
+      "id": "P019",
+      "name": "Prevention and Remedy of Enforced Disappearance Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-08-03",
+      "latest_action_date": "2026-09-06",
+      "latest_action": "Passed by voice vote after opposition walkout",
+      "ministry": "Ministry of Home Affairs / Law",
+      "users": "Victims and families of enforced disappearance; security forces",
+      "summary": "Makes enforced disappearance a standalone, non-bailable offence (life imprisonment, death penalty as maximum per some reports), with state-funded legal aid, medical care, rehabilitation and a compensation fund.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/416657/cabinet-approves-draft-law-criminalizing-enforced",
+      "opposition_feedback": "Jamaat and NCP walked out at introduction (27 Aug) and passage (6 Sep), protesting with black cloths and calling it a 'black day'. Jamaat MP Mir Ahmad Bin Quasem (Arman) said provisions signal security forces can stay unaccountable; opposition said it would not be party to a weak, piecemeal reform. Human Rights Watch also criticised the new laws.",
+      "opposition_parties": "Jamaat-e-Islami; NCP; 11-party alliance",
+      "opposition_sources": "https://www.jagonews24.com/en/national/news/95831 | https://dailysangram.com/bangladesh/zKCWBlga0bUH/ | https://bahumat.net/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%80%E0%A6%A6%E0%A6%B2/",
+      "other_sources": "https://hrw.org/news/2026/09/22/bangladesh-new-laws-reverse-rights-protections-empower-abusers | https://en.prothomalo.com/bangladesh/government/6qg1b0zfvj",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1737.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 107 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P020",
+      "name": "National Human Rights Commission Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-08-10",
+      "latest_action_date": "2026-09-06",
+      "latest_action": "Passed after opposition walkout",
+      "ministry": "Ministry of Law, Justice and Parliamentary Affairs",
+      "users": "NHRC; victims of rights abuses; law enforcement",
+      "summary": "New NHRC law with a National Preventive Mechanism unit against custodial torture/death/disappearance, interim-order powers and broader representation; but the commission cannot directly investigate security forces.",
+      "details_link": "https://www.thedailystar.net/news/news/cabinet-gives-final-approval-draft-human-rights-commission-act-2026-4244671",
+      "opposition_feedback": "Opposition walked out; Shafiqur Rahman said the law treats state forces differently from ordinary citizens for the same offence and is weaker than needed. HRW said it does not let the NHRC directly investigate security forces.",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://www.thedailystar.net/news/governance/parliament/news/opposition-walks-out-over-nhrc-bill-alleges-unequal-rules-rights-violations-4266351",
+      "other_sources": "https://hrw.org/news/2026/09/22/bangladesh-new-laws-reverse-rights-protections-empower-abusers",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1736.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 106 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P021",
+      "name": "Transfer of Property (Amendment) Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-08-03",
+      "latest_action_date": "2026-09-06",
+      "latest_action": "Passed by parliament",
+      "ministry": "Ministry of Law, Justice and Parliamentary Affairs",
+      "users": "Property owners who gift property (especially elderly parents) and recipients",
+      "summary": "Lets a donor keep lifetime use (enjoyment) of property after gifting it.",
+      "details_link": "https://en.prothomalo.com/bangladesh/politics/lk4h6bfthb",
+      "opposition_feedback": "Jamaat called it contrary to the Quran and Sunnah, opposed it in parliament (walkout), demanded its withdrawal and review by the Islamic Foundation fatwa board, and warned of a stronger movement if not withdrawn.",
+      "opposition_parties": "Jamaat-e-Islami",
+      "opposition_sources": "https://en.prothomalo.com/bangladesh/politics/lk4h6bfthb | https://www.dhakatribune.com/bangladesh/politics/419310/jamaat-protests-property-transfer-law-demands",
+      "other_sources": "https://www.bssnews.net/news/411453",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1735.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 105 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P022",
+      "name": "Essential Medicines List 2026 & Drug Pricing Method 2026 — repeal for revision",
+      "type": "Policy decision",
+      "status": "Cabinet approved",
+      "first_action_date": "2026-08-03",
+      "latest_action_date": "2026-08-03",
+      "latest_action": "Cabinet endorsed repeal so both can be revised",
+      "ministry": "Ministry of Health",
+      "users": "Patients, pharmaceutical companies, pharmacies",
+      "summary": "Withdrew the essential medicines list and drug pricing method issued earlier so they can be redone in line with legal requirements.",
+      "details_link": "https://www.bssnews.net/news/411453",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet (BSS)",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "No official document found online yet",
+      "official_links_more": ""
+    },
+    {
+      "id": "P023",
+      "name": "Bank Resolution Act, 2026 (Section 18A added) and Bank Resolution (Amendment) Act, 2026 (Section 18A repealed)",
+      "type": "Acts",
+      "status": "Passed by parliament — Acts No. 88 and 108 of 2026",
+      "first_action_date": "2026-04-10",
+      "latest_action_date": "2026-09-09",
+      "latest_action": "Amendment passed 9 Sep 2026 repealing Section 18A",
+      "ministry": "Financial Institutions Division, Ministry of Finance / Bangladesh Bank",
+      "users": "Troubled banks under resolution (incl. the five Islamic banks merged into Sammilito Islami Bank), their depositors, former owners/directors",
+      "summary": "When the interim ordinance was turned into the Bank Resolution Act (10 Apr 2026), the government added Section 18A letting former shareholders of banks under resolution apply to regain ownership. After criticism, the cabinet approved repealing it (10 Aug) and parliament passed the amendment on 9 Sep 2026.",
+      "details_link": "https://www.dhakatribune.com/business/banks/419528/parliament-passes-bank-resolution-amendment-bill",
+      "opposition_feedback": "Opposition MPs objected to Section 18A on the day the Act was passed, saying it was meant to hand banks back to controversial businessmen such as S Alam. An opposition member of the finance standing committee said they had demanded its repeal and that the Bank Resolution Act itself was unnecessary; the opposition did not object to the repeal. (Context: development partners also criticised the clause.)",
+      "opposition_parties": "Jamaat-e-Islami; opposition bench",
+      "opposition_sources": "https://en.prothomalo.com/amp/story/business/local/nebr0co25b | https://unb.com.bd/category/Bangladesh/opposition-lawmaker-holds-up-fragile-financial-situation-at-standing-committee-meeting/194699 | https://bdnews24.com/business/f0fd470648a7",
+      "other_sources": "https://www.bssnews.net/js-session/422931 | https://www.dhakatribune.com/business/banks/417226/bank-resolution-act-cabinet-repeals-controversial",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1738.html",
+      "official_source": "Laws of Bangladesh — Bank Resolution (Amendment) Act, Act No. 108 of 2026; original Act in next column",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1717.html (Bank Resolution Act, Act No. 88 of 2026)"
+    },
+    {
+      "id": "P024",
+      "name": "National Visa Policy, 2026",
+      "type": "Policy",
+      "status": "In force (gazetted)",
+      "first_action_date": "2026-08-10",
+      "latest_action_date": "2026-09-03",
+      "latest_action": "Gazetted by Home Ministry on 3 Sep 2026, effective immediately",
+      "ministry": "Ministry of Home Affairs",
+      "users": "Foreign investors, tourists, business travellers, skilled foreign workers",
+      "summary": "Aims to boost FDI and tourism, ease international travel and attract skilled workers.",
+      "details_link": "https://www.sonalinews.com/national/news/274342",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.thedailystar.net/news/news/cabinet-gives-final-approval-draft-human-rights-commission-act-2026-4244671",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-moha/2026/8/cb5adb43-eaef-4de4-8156-d666464d4283.pdf",
+      "official_source": "Ministry of Home Affairs — Visa Policy 2026 (gazetted 3 Sep 2026)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P025",
+      "name": "Special Response Battalion (SRB) Act, 2026 — RAB abolished",
+      "type": "Act",
+      "status": "In force",
+      "first_action_date": "2026-08-17",
+      "latest_action_date": "2026-09-16",
+      "latest_action": "Passed 10 Sep; SRB started operating 16 Sep",
+      "ministry": "Ministry of Home Affairs",
+      "users": "Police and former RAB personnel; public (law enforcement)",
+      "summary": "Dissolves the Rapid Action Battalion and creates a Special Response Battalion under police, transferring RAB's personnel, powers, property and records; includes a complaint redress committee.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/parliament/419534/parliament-passes-law-to-replace-rab-with-srb",
+      "opposition_feedback": "Opposition called it 'old wine in a new bottle' — RAB renamed with the same manpower and powers. Nahid Islam (NCP) said all parties pledged to abolish RAB and questioned creating another body under a new name; Shafiqur Rahman demanded withdrawal and further review. Opposition filed dissent notes on eight issues (e.g. wanted the complaint committee headed by a retired judge) and sought select committee / public opinion — rejected. HRW said it renames RAB with fewer safeguards.",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://unb.com.bd/category/Bangladesh/bill-proposing-creation-of-srb-replacing-rab-placed-in-parliament/194576 | https://www.jagonews24.com/en/national/news/95970 | https://unb.com.bd/category/Bangladesh/opposition-mps-submit-dissent-notes-on-eight-issues-in-srb-bill/194908 | https://observerbd.com/news/592715",
+      "other_sources": "https://bdnews24.com/bangladesh/82034bcbd3ff | https://hrw.org/news/2026/09/22/bangladesh-new-laws-reverse-rights-protections-empower-abusers",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1739.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 109 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P026",
+      "name": "Armed Police Battalion (APBn) Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-08-01",
+      "latest_action_date": "2026-09-10",
+      "latest_action": "Passed by voice vote",
+      "ministry": "Ministry of Home Affairs",
+      "users": "Armed Police Battalion units (VIP security, hill, airport battalions); public",
+      "summary": "Replaces the old APBn ordinance with a Bangla-language law defining APBn units incl. Special Security and Protection Battalion, hill and airport battalions.",
+      "details_link": "https://dailynayadiganta.com/bangladesh/national/Mv6MXsq8OSMW",
+      "opposition_feedback": "Opposition proposed sending it to a select committee; rejected.",
+      "opposition_parties": "Jamaat-e-Islami",
+      "opposition_sources": "https://www.jagonews24.com/en/amp/95969",
+      "other_sources": "https://unb.com.bd/news/tag/157362",
+      "reliability": "Multiple outlets (cabinet date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1740.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 110 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P027",
+      "name": "Bogura Development Authority Act, 2026",
+      "type": "Act",
+      "status": "Passed by parliament",
+      "first_action_date": "2026-07-23",
+      "latest_action_date": "2026-11-16",
+      "latest_action": "Passed by voice vote",
+      "ministry": "Ministry of Housing and Public Works",
+      "users": "Residents, landowners and developers in Bogura City Corporation and nearby areas",
+      "summary": "Creates a RAJUK-style authority for Bogura; no construction without its clearance; can levy development fees and borrow.",
+      "details_link": "https://www.bssnews.net/js-session/446636",
+      "opposition_feedback": "Opposition and independent MPs took part in the debate; Opposition Leader Shafiqur Rahman remarked that Bogura had been neglected under the previous (Awami League) government. Earlier, critics questioned favouritism toward Bogura (BNP's home district); a minister denied this.",
+      "opposition_parties": "Jamaat-e-Islami",
+      "opposition_sources": "https://www.bssnews.net/js-session/446636 | https://www.bssnews.net/news/404135",
+      "other_sources": "https://thefinancialexpress.com.bd/national/bogura-development-authority-bill-passed-in-parliament",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1744.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 111 of 2026, with gazetted copy",
+      "official_links_more": ""
+    },
+    {
+      "id": "P028",
+      "name": "Special Solar Power Installation Act, 2026",
+      "type": "Act (draft; replaces ordinance)",
+      "status": "Passed by parliament — Act No. 114 of 2026",
+      "first_action_date": "2026-11-02",
+      "latest_action_date": "2026-11-25",
+      "latest_action": "Enacted as Act No. 114 of 2026, replacing Ordinance No. 39 (date approximate, late Nov 2026)",
+      "ministry": "Power Division",
+      "users": "Solar developers, government offices/rooftops, power consumers",
+      "summary": "Speeds up solar installations nationwide; ordinance already promulgated under Article 93(1), law to be placed in next session.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/power-energy/423569/cabinet-clears-draft-law-to-expedite-solar-power",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.bssnews.net/news-flash/441295",
+      "reliability": "Multiple outlets (enactment date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1747.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 114 of 2026, with gazetted copy",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1743.html (Special Solar Power Installation Ordinance, Ordinance No. 39 of 2026)"
+    },
+    {
+      "id": "P029",
+      "name": "Public Procurement (Second Amendment) Act, 2026",
+      "type": "Act (draft)",
+      "status": "Passed by parliament — Act No. 112 of 2026",
+      "first_action_date": "2026-11-02",
+      "latest_action_date": "2026-11-25",
+      "latest_action": "Enacted as Act No. 112 of 2026 (date approximate, late Nov 2026)",
+      "ministry": "Finance Division (CPTU/BPPA)",
+      "users": "Government agencies, contractors and suppliers",
+      "summary": "Further amends procurement law for transparency, accountability, equal treatment and open competition.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/423570/cabinet-approves-draft-public-procurement-2nd",
+      "opposition_feedback": "No direct reaction to this bill found. (NCP's Hasnat Abdullah has separately criticised the government's use of direct procurement for the Family/Farmer Card projects.)",
+      "opposition_parties": "None found (related: NCP)",
+      "opposition_sources": "",
+      "other_sources": "https://dhakamail.com/national/340472",
+      "reliability": "Multiple outlets (enactment date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1745.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 112 of 2026, with gazetted copy",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1741.html (ordinance it replaced, No. 37 of 2026)"
+    },
+    {
+      "id": "P030",
+      "name": "Value Added Tax and Supplementary Duty (Amendment) Act, 2026 — quarterly VAT returns",
+      "type": "Act (draft)",
+      "status": "Passed by parliament — Act No. 113 of 2026",
+      "first_action_date": "2026-11-15",
+      "latest_action_date": "2026-11-25",
+      "latest_action": "Enacted as Act No. 113 of 2026 (date approximate, late Nov 2026)",
+      "ministry": "Internal Resources Division / NBR",
+      "users": "VAT-registered businesses",
+      "summary": "Replaces the monthly VAT return requirement with returns every three months (per tax period), as announced in the FY27 budget.",
+      "details_link": "https://sarabangla.net/news/financial-development/post-1220802/",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet (enactment date approximate)",
+      "date_added": "2026-12-06",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1746.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 113 of 2026, with gazetted copy",
+      "official_links_more": "https://bdlaws.minlaw.gov.bd/act-1742.html (ordinance it replaced, No. 38 of 2026)"
+    },
+    {
+      "id": "P031",
+      "name": "Speedy Trial Tribunal (Amendment) Ordinance, 2026",
+      "type": "Ordinance (draft)",
+      "status": "Cabinet approved — to be promulgated, then tabled in parliament",
+      "first_action_date": "2026-11-30",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Final cabinet approval subject to vetting",
+      "ministry": "Law and Justice Division",
+      "users": "Accused and victims in murder, extortion, robbery, mugging and dacoity cases; courts",
+      "summary": "Adds extortion, mugging, robbery and banditry to speedy-trial tribunals (alongside murder, rape, arms, explosives, narcotics) to improve law and order; to be placed in parliament's winter session.",
+      "details_link": "https://www.thedailystar.net/news/crime-justice/news/extortion-robbery-cases-be-tried-speedy-tribunals-4337241",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://bdnews24.com/bangladesh/3q2vuy81oc",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "Not yet published — ordinance approved by cabinet 30 Nov 2026, not on the Laws portal as of 1 Dec 2026",
+      "official_links_more": ""
+    },
+    {
+      "id": "P032",
+      "name": "Income tax rate revisions (textiles, firms/AOPs, agriculture-linked sectors) & wire-rod duty concession",
+      "type": "Tax measures (SROs)",
+      "status": "Cabinet approved",
+      "first_action_date": "2026-11-30",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Approved subject to vetting",
+      "ministry": "Internal Resources Division / NBR",
+      "users": "Textile manufacturers; firms and associations of persons; livestock, dairy, fisheries, horticulture businesses; electrode and wire-drawing makers",
+      "summary": "Revised business income tax rates for several sectors for 2026-27 and reduced customs duty and taxes on wire rod raw material.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/426221/cabinet-fixes-new-govt-office-hours-approves",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "Not yet published — NBR SROs awaiting vetting",
+      "official_links_more": ""
+    },
+    {
+      "id": "P033",
+      "name": "New government office hours (9am–5pm)",
+      "type": "Administrative decision",
+      "status": "In force",
+      "first_action_date": "2026-11-30",
+      "latest_action_date": "2026-12-01",
+      "latest_action": "Effective from 1 December 2026",
+      "ministry": "Ministry of Public Administration / Cabinet Division",
+      "users": "Government employees; citizens using government services",
+      "summary": "Government offices to open at 9am and close at 5pm from 1 Dec 2026.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/426221/cabinet-fixes-new-govt-office-hours-approves",
+      "opposition_feedback": "No opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "Ministry of Public Administration notification of 1 Dec 2026 — not found online (see news link)",
+      "official_links_more": "https://www.jugantor.com/national/1192692"
+    },
+    {
+      "id": "P034",
+      "name": "Universal Card & 9-crore-jobs / USD 1 trillion economy roadmap",
+      "type": "Policy announcement",
+      "status": "Announced",
+      "first_action_date": "2026-07-15",
+      "latest_action_date": "2026-07-15",
+      "latest_action": "Announced by PM",
+      "ministry": "Prime Minister's Office",
+      "users": "Recipients of all government welfare schemes; job seekers",
+      "summary": "Plan to bring all welfare programmes under one Universal Card and create 9 crore jobs, shifting to an investment-led economy targeting USD 1 trillion by 2034.",
+      "details_link": "https://www.jagonews24.com/en/national/news/94322",
+      "opposition_feedback": "No specific opposition reaction found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.pressenza.com/2026/06/roadmap-of-new-bangladesh-100-days-of-tarique-rahmans-government-amid-dreams-of-reform-and-a-trillion-dollar-economy/",
+      "reliability": "Single outlet",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "No official document — policy announcement (see news link)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P035",
+      "name": "Second Jamuna Bridge & reopening 40 closed mills/factories by 2027",
+      "type": "Development announcement",
+      "status": "Announced",
+      "first_action_date": "2026-12-05",
+      "latest_action_date": "2026-12-05",
+      "latest_action": "Announced by PM at Gaibandha rally",
+      "ministry": "Prime Minister's Office / Road Transport & Bridges; Industries",
+      "users": "Northern region residents, workers of closed mills (incl. Mahimaganj Sugar Mill)",
+      "summary": "PM pledged a second Jamuna Bridge, reopening of 40 closed mills and factories by 2027, and other northern-region development projects.",
+      "details_link": "https://www.dhakatribune.com/bangladesh/426740/pm-tarique-promises-second-jamuna-bridge-40",
+      "opposition_feedback": "No opposition reaction found yet (announced 5 Dec 2026).",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet",
+      "date_added": "2026-12-06",
+      "official_link": "",
+      "official_source": "No official document — policy announcement (see news link)",
+      "official_links_more": ""
+    },
+    {
+      "id": "P036",
+      "name": "Removal of Bangladesh Bank Governor Ahsan H Mansur and appointment of Md Mostaqur Rahman",
+      "type": "Government decision (central bank leadership)",
+      "status": "Completed",
+      "first_action_date": "2026-02-25",
+      "latest_action_date": "2026-02-25",
+      "latest_action": "Finance Division notifications cancelled Mansur's remaining tenure and appointed Mostaqur Rahman for four years",
+      "ministry": "Financial Institutions Division, Ministry of Finance",
+      "users": "Bangladesh Bank; banks, depositors and the financial sector",
+      "summary": "Days after taking office, the government removed the interim-era governor amid protests by a section of central bank officials and appointed garment entrepreneur Md Mostaqur Rahman, the first businessman to lead Bangladesh Bank.",
+      "details_link": "https://www.thedailystar.net/business/news/govt-appoints-new-bb-governor-after-ousting-ahsan-mansur-amid-turmoil-4114726",
+      "official_link": "",
+      "official_source": "Finance Division notifications of 25 Feb 2026 — not found online (see news link)",
+      "official_links_more": "",
+      "opposition_feedback": "Jamaat said Mansur was removed in a publicly humiliating way. NCP convener Nahid Islam called the new appointment shameless and undemocratic, said removing Mansur opened the way for looting and money laundering, and that it put central bank autonomy in question. (Context: TIB demanded cancellation of the appointment, and a writ petition challenged both the removal and the appointment.)",
+      "opposition_parties": "Jamaat-e-Islami; NCP",
+      "opposition_sources": "https://www.tbsnews.net/bangla/bangladesh/news-details-459866 | https://thedailycampus.com/politics/243397 | https://www.deshrupantor.com/667823",
+      "other_sources": "https://thefinancialexpress.com.bd/economy/two-pronged-challenge-to-bb-governor-removal-new-appointment",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "P037",
+      "name": "Bangladesh Bank (Amendment) Act, 2026 — age limit for Governor removed",
+      "type": "Act",
+      "status": "Passed by parliament — Act No. 83 of 2026",
+      "first_action_date": "2026-04-10",
+      "latest_action_date": "2026-04-10",
+      "latest_action": "Passed by voice vote",
+      "ministry": "Financial Institutions Division, Ministry of Finance",
+      "users": "Bangladesh Bank governor post; the central bank",
+      "summary": "Amends the Bangladesh Bank Order 1972 to remove the 67-year maximum age for the Governor, making permanent an interim-era ordinance.",
+      "details_link": "https://www.bssnews.net/js-session/376458",
+      "official_link": "https://bdlaws.minlaw.gov.bd/act-1712.html",
+      "official_source": "Laws of Bangladesh (bdlaws.minlaw.gov.bd) — Act No. 83 of 2026, with gazetted copy",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition reaction found in news so far (no amendments were proposed to its clauses).",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.dhakatribune.com/bangladesh/parliament/407429/age-limit-removed-for-bangladesh-bank-governor-s",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "P038",
+      "name": "Bangladesh Bank monetary policy FY2026-27 (policy rate cut to 9.5%, quarterly MPS)",
+      "type": "Monetary policy (Bangladesh Bank)",
+      "status": "In force",
+      "first_action_date": "2026-06-30",
+      "latest_action_date": "2026-09-30",
+      "latest_action": "First quarterly MPS (Oct–Dec 2026) kept the repo rate at 9.5%",
+      "ministry": "Bangladesh Bank (central bank) — Monetary Policy Department",
+      "users": "Banks, borrowers, savers, businesses; everyone affected by inflation and interest rates",
+      "summary": "MPS for Jul–Dec 2026 (30 Jun) kept the policy rate at 10% with a 7.5% inflation ceiling and 6.5% growth target; on 30 Jul the MPC cut it to 9.5%, the first easing in six years, and moved to quarterly policy statements (first one 30 Sep, rate held at 9.5%).",
+      "details_link": "https://www.thedailystar.net/news/bangladesh/news/bb-cuts-policy-rate-first-time-6-years-4236826",
+      "official_link": "https://www.bb.org.bd/monetaryactivity/mps/mps_h1fy27.pdf",
+      "official_source": "Bangladesh Bank — Monetary Policy Statement July–December 2026",
+      "official_links_more": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf (Quarterly MPS Oct–Dec 2026)",
+      "opposition_feedback": "No opposition party statement found in news so far. (Context: economists questioned whether tight policy can work while BB keeps injecting liquidity into weak banks.)",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.thedailystar.net/business/news/bb-sticks-tight-monetary-policy-inflation-stays-high-4212646 | https://unb.com.bd/category/business/bb-unveils-first-quarterly-monetary-policy-keeps-policy-rate-unchanged-at-95/196649",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "P039",
+      "name": "Tk 60,000 crore Stimulus Package 2026 (Bangladesh Bank)",
+      "type": "Credit / refinance programme (Bangladesh Bank)",
+      "status": "Being implemented",
+      "first_action_date": "2026-05-23",
+      "latest_action_date": "2026-10-15",
+      "latest_action": "Tk 14,519.79 crore disbursed across the schemes by 15 Oct 2026",
+      "ministry": "Bangladesh Bank (central bank), with Finance Division interest subsidy",
+      "users": "Closed and struggling factories, service firms, farmers and rural businesses, CMSMEs, exporters, North Bengal agri hub, youth and green projects",
+      "summary": "Tk 41,000 crore refinance from banks' surplus long-term deposits (Tk 20,000 crore to reopen closed industries, Tk 10,000 crore agriculture, Tk 5,000 crore CMSME, Tk 3,000 crore each for export diversification and North Bengal agri hub) plus Tk 19,000 crore of BB's own funds for targeted schemes; aims at 2.5 million jobs.",
+      "details_link": "https://www.bssnews.net/business/389737",
+      "official_link": "",
+      "official_source": "Scheme circulars on bb.org.bd — specific link not found yet",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://online91.thedailystar.net/news/bangladesh/news/tk-60000cr-stimulus-private-sector-4183136 | https://unb.com.bd/category/Business/tk-60000cr-stimulus-package-over-tk-14519cr-disbursed-as-of-mid-october-bangladesh-bank/198201",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "P040",
+      "name": "Special Exit Policy for defaulted loans — interest waiver on one-time settlement (BRPD-1 Circular Letter No. 23/2026)",
+      "type": "Banking regulation (Bangladesh Bank circular)",
+      "status": "In force (until 31 Dec 2026)",
+      "first_action_date": "2026-06-29",
+      "latest_action_date": "2026-11-20",
+      "latest_action": "BB told banks to speed up settlements under the facility",
+      "ministry": "Bangladesh Bank (central bank) — BRPD",
+      "users": "Borrowers with loans classified bad/loss as of 30 Jun 2026 (incl. those rescheduled since 6 Aug 2024); banks; finance companies (separate NBFI version from 16 Jul)",
+      "summary": "Lets bank boards waive all charged and uncharged interest if the defaulter repays the outstanding amount in one lump sum by 31 Dec 2026; drops the old rule that banks first recover their cost of funds. Loans involving fraud or fund diversion are excluded in the NBFI version.",
+      "details_link": "https://www.tbsnews.net/economy/banking/bb-allow-waiver-tk1-lakh-crore-interest-default-loans-clean-balance-sheet-1476641",
+      "official_link": "",
+      "official_source": "BRPD-1 Circular Letter No. 23, 29 Jun 2026 — direct link not found yet (bb.org.bd circulars page)",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far. (Context: a former BIBM director general and other bankers criticised the waiver; borrowers who repay on time complained they get no similar relief; a Nov 2026 report said the policy is not reducing bad loans.)",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.bd-pratidin.com/economy/2026/07/01/1269191 | https://www.dhakatribune.com/business/banks/414263/npl-crisis-can-bangladesh-bank-recover-tk5.88 | https://www.bssnews.net/business/406227",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "P041",
+      "name": "Relaxed loan rescheduling & restructuring rules (incl. 15-year terms for defaulters over Tk 1,000 crore)",
+      "type": "Banking regulation (Bangladesh Bank circulars)",
+      "status": "In force",
+      "first_action_date": "2026-02-22",
+      "latest_action_date": "2026-08-31",
+      "latest_action": "BRPD-1 Circular Letter No. 30/2026 extended restructuring to loans up to 30 Sep 2026 and allowed up to 15 years incl. 2-year grace for large borrowers",
+      "ministry": "Bangladesh Bank (central bank) — BRPD",
+      "users": "Distressed borrowers and defaulters (esp. large groups and export industries); banks and finance companies",
+      "summary": "22 Feb: half of the required down payment can be paid upfront and the rest within six months. 31 Aug: borrowers with Tk 1,000 crore+ exposure may reschedule for up to 15 years with a two-year repayment holiday; NBFI borrowers got a matching extension (16 Jul).",
+      "details_link": "https://www.dhakatribune.com/business/banks/418834/bb-eases-loan-rescheduling-restructuring-rules",
+      "official_link": "",
+      "official_source": "BRPD circulars of 22 Feb and 31 Aug 2026 — direct links not found yet",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far. (Context: The Daily Star called it another lifeline for bad debt, noting quarterly extensions since Sept 2025.)",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.tbsnews.net/economy/banking/bb-eases-loan-rescheduling-rules-default-risks-mount-1368696 | https://en.prothomalo.com/business/local/m0zj13odyp | https://www.thedailystar.net/business/news/another-lifeline-bad-debt-4262681",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-06"
+    }
+  ],
+  "acts_2026": {
+    "source": "https://bdlaws.minlaw.gov.bd/volume-58.html",
+    "checked": "2026-12-06",
+    "note": "All Acts of 2026 listed on the official Laws of Bangladesh portal. Every 2026 Act was passed by the 13th Jatiya Sangsad; many ratify interim-government ordinances.",
+    "acts": [
+      {
+        "act_no": 1,
+        "title": "সরকারি চাকরি (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1630.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 2,
+        "title": "সরকারি, স্বায়ত্তশাসিত, সংবিধিবদ্ধ সরকারি কর্তৃপক্ষ, পাবলিক নন-ফাইন্যানসিয়াল কর্পোরেশনসহ স্ব-শাসিত সংস্থাসমূহে সরাসরি নিয়োগের ক্ষেত্রে সর্বোচ্চ বয়সসীমা নির্ধারণ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1631.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 3,
+        "title": "Representation of the People (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1632.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 4,
+        "title": "ভোটার তালিকা (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1633.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 5,
+        "title": "নির্বাচন কমিশন সচিবালয় (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1634.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 6,
+        "title": "নির্বাচন কর্মকর্তা (বিশেষ বিধান) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1635.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 7,
+        "title": "জাতীয় সংসদের নির্বাচনি এলাকার সীমানা নির্ধারণ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1636.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 8,
+        "title": "জাতীয় সংসদ সচিবালয় (অন্তর্বর্তীকালীন বিশেষ বিধান) (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1637.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 9,
+        "title": "Bangladesh Law Officers (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1638.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 10,
+        "title": "বাংলাদেশ হাওর ও জলাভূমি সংরক্ষণ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1639.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 11,
+        "title": "Code of Criminal Procedure (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1640.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 12,
+        "title": "Civil Courts (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1641.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 13,
+        "title": "International Crimes (Tribunals) (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1642.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 14,
+        "title": "Registration (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1643.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 15,
+        "title": "বঙ্গবন্ধু শেখ মুজিব মেডিক্যাল বিশ্ববিদ্যালয় (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1644.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 16,
+        "title": "শেখ হাসিনা মেডিক্যাল বিশ্ববিদ্যালয়, খুলনা (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1645.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 17,
+        "title": "বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব মেডিক্যাল বিশ্ববিদ্যালয়, সিলেট (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1646.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 18,
+        "title": "বিদ্যুৎ ও জ্বালানীর দ্রুত সরবরাহ বৃদ্ধি (বিশেষ বিধান) (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1647.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 19,
+        "title": "নির্দিষ্টকরণ (সম্পূরক) (২০২৪-২৫ অর্থবৎসর) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1648.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 20,
+        "title": "নির্দিষ্টকরণ (২০২৫-২০২৬ অর্থ বৎসর) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1649.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 21,
+        "title": "বঙ্গবন্ধু দারিদ্র্য বিমোচন ও পল্লী উন্নয়ন একাডেমি (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1650.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 22,
+        "title": "শেখ রাসেল পল্লী উন্নয়ন একাডেমি, রংপুর (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1651.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 23,
+        "title": "বাণিজ্যিক আদালত আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1652.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 24,
+        "title": "সরকারি হিসাব নিরীক্ষা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1653.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 25,
+        "title": "Protection and Conservation of Fish (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1654.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 26,
+        "title": "শেখ হাসিনা পল্লী উন্নয়ন একাডেমি,জামালপুর (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1655.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 27,
+        "title": "পানি সরবরাহ ও পয়ঃনিষ্কাশন কর্তৃপক্ষ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1656.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 28,
+        "title": "সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1657.html",
+        "tracked_as": "P006"
+      },
+      {
+        "act_no": 29,
+        "title": "জুলাই গণঅভ্যুত্থান (সুরক্ষা ও দায় নির্ধারণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1658.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 30,
+        "title": "জাতির পিতার পরিবার-সদস্যগণের নিরাপত্তা (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1659.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 31,
+        "title": "স্থানিক পরিকল্পনা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1660.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 32,
+        "title": "পরিত্যক্ত বাড়ি (সম্পূরক বিধানাবলি) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1661.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 33,
+        "title": "বিশেষ নিরাপত্তা বাহিনী (Special Security Force) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1662.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 34,
+        "title": "বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1663.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 35,
+        "title": "বাংলাদেশ বেসরকারি রপ্তানী প্রক্রিয়াকরণ অঞ্চল (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1664.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 36,
+        "title": "Code of Civil Procedure (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1665.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 37,
+        "title": "জাতীয় ক্রীড়া পরিষদ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1666.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 38,
+        "title": "বঙ্গবন্ধু ক্রীড়াসেবী কল্যাণ ফাউন্ডেশন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1667.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 39,
+        "title": "শেখ হাসিনা জাতীয় যুব উন্নয়ন ইনস্টিটিউট (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1668.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 40,
+        "title": "বাংলাদেশ এনার্জি রেগুলেটরী কমিশন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1669.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 41,
+        "title": "পাবলিক প্রকিউরমেন্ট (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1670.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 42,
+        "title": "বৈদেশিক কর্মসংস্থান ও অভিবাসী (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1671.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 43,
+        "title": "বাংলাদেশ শ্রম (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1672.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 44,
+        "title": "স্থানীয় সরকার (ইউনিয়ন পরিষদ) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1673.html",
+        "tracked_as": "P009"
+      },
+      {
+        "act_no": 45,
+        "title": "আইনগত সহায়তা প্রদান (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1674.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 46,
+        "title": "জাতীয় মানবাধিকার কমিশন (রহিতকরণ ও পুনঃপ্রচলন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1675.html",
+        "tracked_as": "P008"
+      },
+      {
+        "act_no": 47,
+        "title": "সুপ্রীম কোর্ট সচিবালয় (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1676.html",
+        "tracked_as": "P007"
+      },
+      {
+        "act_no": 48,
+        "title": "সুপ্রীম কোর্টের বিচারক নিয়োগ (রহিতকরণ) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1677.html",
+        "tracked_as": "P007"
+      },
+      {
+        "act_no": 49,
+        "title": "জাতীয় মুক্তিযোদ্ধা কাউন্সিল (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1678.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 50,
+        "title": "ভূমি ব্যবহার নিয়ন্ত্রণ ও কৃষিভূমি সুরক্ষা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1679.html",
+        "tracked_as": "P011"
+      },
+      {
+        "act_no": 51,
+        "title": "বাংলাদেশ টেলিযোগাযোগ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1680.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 52,
+        "title": "বাংলাদেশ গ্যাস (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1681.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 53,
+        "title": "মানবদেহে অঙ্গ-প্রত্যঙ্গ সংযোজন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1682.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 54,
+        "title": "বৈদেশিক অনুদান (স্বেচ্ছাসেবামূলক কার্যক্রম) রেগুলেশন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1683.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 55,
+        "title": "মানব পাচার ও অভিবাসী চোরাচালান প্রতিরোধ ও দমন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1684.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 56,
+        "title": "বন ও বৃক্ষ সংরক্ষণ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1685.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 57,
+        "title": "বঙ্গবন্ধু শেখ মুজিবুর রহমান নভোথিয়েটার (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1686.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 58,
+        "title": "বঙ্গবন্ধু বিজ্ঞান ও প্রযুক্তি ফেলোশিপ ট্রাস্ট (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1687.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 59,
+        "title": "জেলা পরিষদ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1688.html",
+        "tracked_as": "P009"
+      },
+      {
+        "act_no": 60,
+        "title": "স্থানীয় সরকার (পৌরসভা) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1689.html",
+        "tracked_as": "P009"
+      },
+      {
+        "act_no": 61,
+        "title": "স্থানীয় সরকার (সিটি কর্পোরেশন) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1690.html",
+        "tracked_as": "P009"
+      },
+      {
+        "act_no": 62,
+        "title": "উপজেলা পরিষদ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1691.html",
+        "tracked_as": "P009"
+      },
+      {
+        "act_no": 63,
+        "title": "ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1692.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 64,
+        "title": "Bangladesh House Building Finance Corporation (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1693.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 65,
+        "title": "Negotiable Instruments (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1694.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 66,
+        "title": "বাংলাদেশ বিল্ডিং রেগুলেটরি কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1695.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 67,
+        "title": "রাজধানী উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1696.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 68,
+        "title": "নারায়ণগঞ্জ উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1697.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 69,
+        "title": "বরিশাল উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1698.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 70,
+        "title": "ময়মনসিংহ উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1699.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 71,
+        "title": "বাংলাদেশ শিল্পকলা একাডেমি (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1704.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 72,
+        "title": "বাংলাদেশ বনশিল্প উন্নয়ন কর্পোরেশন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1700.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 73,
+        "title": "কুমিল্লা উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1701.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 74,
+        "title": "রংপুর উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1702.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 75,
+        "title": "আমানত সুরক্ষা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1703.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 76,
+        "title": "The Excises and Salt (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1705.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 77,
+        "title": "মূল্য সংযোজন কর ও সম্পূরক শুল্ক (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1706.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 78,
+        "title": "ঢাকা সেন্ট্রাল ইউনিভার্সিটি আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1707.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 79,
+        "title": "বিশ্ববিদ্যালয় সংক্রান্ত কতিপয় আইন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1708.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 80,
+        "title": "জাতীয় উপাত্ত ব্যবস্থাপনা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1709.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 81,
+        "title": "সাইবার সুরক্ষা আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1710.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 82,
+        "title": "গ্রামীণ ব্যাংক (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1711.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 83,
+        "title": "Bangladesh Bank (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1712.html",
+        "tracked_as": "P037"
+      },
+      {
+        "act_no": 84,
+        "title": "মহেশখালী সমন্বিত উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1713.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 85,
+        "title": "নারী ও শিশু নির্যাতন দমন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1714.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 86,
+        "title": "বন্যপ্রাণী (সংরক্ষণ ও নিরাপত্তা) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1715.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 87,
+        "title": "জুলাই গণঅভ্যুত্থানে শহিদ পরিবার এবং জুলাই যোদ্ধাদের কল্যাণ ও পুনর্বাসন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1716.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 88,
+        "title": "ব্যাংক রেজল্যুশন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1717.html",
+        "tracked_as": "P023"
+      },
+      {
+        "act_no": 89,
+        "title": "অর্থ (২০২৫-২০২৬ অর্থ বৎসর) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1718.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 90,
+        "title": "জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘর আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1719.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 91,
+        "title": "ধূমপান ও তামাকজাত দ্রব্য ব্যবহার (নিয়ন্ত্রণ) (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1720.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 92,
+        "title": "The Members of Parliament (Remuneration and Allowances) (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1721.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 93,
+        "title": "বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1722.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 94,
+        "title": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1723.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 95,
+        "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1724.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 96,
+        "title": "অর্থ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1725.html",
+        "tracked_as": "P013"
+      },
+      {
+        "act_no": 97,
+        "title": "নির্দিষ্টকরণ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1726.html",
+        "tracked_as": "P013"
+      },
+      {
+        "act_no": 98,
+        "title": "জুয়া প্রতিরোধ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1727.html",
+        "tracked_as": "P014"
+      },
+      {
+        "act_no": 99,
+        "title": "সাইবার সুরক্ষা (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1728.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 100,
+        "title": "Public Examinations (Offences) (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1729.html",
+        "tracked_as": "P015"
+      },
+      {
+        "act_no": 101,
+        "title": "মাদকদ্রব্য নিয়ন্ত্রণ (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1730.html",
+        "tracked_as": "P015"
+      },
+      {
+        "act_no": 102,
+        "title": "বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় (দ্বিতীয় সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1731.html",
+        "tracked_as": ""
+      },
+      {
+        "act_no": 103,
+        "title": "বগুড়া বিশ্ববিদ্যালয় আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1732.html",
+        "tracked_as": "P016"
+      },
+      {
+        "act_no": 104,
+        "title": "ইনভেস্ট বাংলাদেশ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1733.html",
+        "tracked_as": "P017"
+      },
+      {
+        "act_no": 105,
+        "title": "Transfer of Property (Amendment) Act, 2026",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1735.html",
+        "tracked_as": "P021"
+      },
+      {
+        "act_no": 106,
+        "title": "জাতীয় মানবাধিকার কমিশন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1736.html",
+        "tracked_as": "P020"
+      },
+      {
+        "act_no": 107,
+        "title": "গুম প্রতিরোধ ও প্রতিকার আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1737.html",
+        "tracked_as": "P019"
+      },
+      {
+        "act_no": 108,
+        "title": "ব্যাংক রেজল্যুশন (সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1738.html",
+        "tracked_as": "P023"
+      },
+      {
+        "act_no": 109,
+        "title": "স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1739.html",
+        "tracked_as": "P025"
+      },
+      {
+        "act_no": 110,
+        "title": "আর্মড পুলিশ ব্যাটালিয়ন (APBn) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1740.html",
+        "tracked_as": "P026"
+      },
+      {
+        "act_no": 111,
+        "title": "বগুড়া উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1744.html",
+        "tracked_as": "P027"
+      },
+      {
+        "act_no": 112,
+        "title": "পাবলিক প্রকিউরমেন্ট (দ্বিতীয় সংশোধন) আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1745.html",
+        "tracked_as": "P029"
+      },
+      {
+        "act_no": 113,
+        "title": "মূল্য সংযোজন কর ও সম্পূরক শুল্ক (সংশোধন) আইন, ২০২৬ (নভেম্বর)",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1746.html",
+        "tracked_as": "P030"
+      },
+      {
+        "act_no": 114,
+        "title": "বিশেষ সৌরবিদ্যুৎ স্থাপন আইন, ২০২৬",
+        "url": "https://bdlaws.minlaw.gov.bd/act-1747.html",
+        "tracked_as": "P028"
+      }
+    ]
+  }
+}

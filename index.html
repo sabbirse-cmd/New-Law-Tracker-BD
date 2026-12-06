@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BNP Government Policy Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a parliamentary order paper, dense and neutral
+   IDEA the legislative pipeline — each law travels from announcement to cabinet, parliament and the gazette
+   PICTURE a five-stage pipeline board with every law as a chip in its stage, opposed ones marked red
+   COLOUR white paper, ink, deep national green for government action, signal red for opposition reaction
+   TYPE IBM Plex Sans 600 for headings and figures, Inter for text
+   LAYOUT finding + figures across the top, pipeline full width beneath; phone: stages stack as rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1513);--ink:light-dark(#121816,#e8eeeb);--mute:light-dark(#5b6762,#9fb0a9);--line:light-dark(#dfe5e2,#26302c);--panel:light-dark(#f3f6f4,#16201c);--green:light-dark(#006a4e,#3fbf8f);--greenbg:light-dark(#e3f1ec,#12302a);--red:light-dark(#c8102e,#ff6b7d);--redbg:light-dark(#fbe9ec,#3a1820);--amber:light-dark(#8a5a00,#f0b44c);--amberbg:light-dark(#fdf1d8,#33270f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,'Hind Siliguri',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"IBM Plex Sans",Inter,sans-serif;letter-spacing:-.02em}
+a{color:var(--green)}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--green);color:#fff}
+.top h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 10px;text-wrap:balance;max-width:20ch}
+.top p{margin:0;color:#d6ece4;max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.25);margin-top:26px;border:1px solid rgba(255,255,255,.25)}
+.fg{background:var(--green);padding:14px 16px}
+.fg .num{font-size:clamp(28px,3.4vw,40px);font-weight:700;line-height:1}
+.fg span{display:block;font-size:13px;color:#d6ece4;margin-top:6px}
+.meta{font-size:13px;color:#cfe6dd;margin-top:14px}
+</style>
+<header class="band top"><div class="wrap">
+  <h1 id="finding">Laws and policies of the BNP government</h1>
+  <p>Every law, ordinance, bill, policy and major programme the government has announced, approved or passed since it took office on 17 February 2026, with how the opposition responded.</p>
+  <div class="figs" id="figs"></div>
+  <div class="meta" id="meta">Loading data…</div>
+</div></header>
+
+<style>
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.stage h3{margin:0;font-size:16px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.stage h3 b{font-size:26px;color:var(--green)}
+.stage .arrow{font-size:13px;color:var(--mute);margin:-4px 0 2px}
+.chips{display:flex;flex-direction:column;gap:6px}
+.chip{all:unset;cursor:pointer;display:block;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:7px 9px;font-size:13px;line-height:1.35}
+.chip:hover,.chip:focus-visible{border-color:var(--green);outline:2px solid var(--green);outline-offset:-1px}
+.chip.rx{border-left:4px solid var(--red)}
+.chip small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin-top:12px}
+.key i{display:inline-block;width:14px;height:12px;border:1px solid var(--line);border-left:4px solid var(--red);vertical-align:-1px;margin-right:6px;background:var(--bg)}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+@media(max-width:900px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pipe{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Where each law stands</h2>
+  <p class="sub">From announcement to cabinet, parliament and enforcement. Tap any item for its full details.</p>
+  <div class="pipe" id="pipe"></div>
+  <div class="key"><span><i></i>Opposition has reacted</span><span>Sorted newest first in each stage</span></div>
+</div></section>
+
+<style>
+.tl{display:flex;align-items:flex-end;gap:6px;height:170px;margin-top:16px;border-bottom:1px solid var(--ink)}
+.mo{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar{width:100%;max-width:56px;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
+.bar .g{background:var(--green)}.bar .r{background:var(--red)}
+.mo .v{font-size:13px;font-weight:600;margin-bottom:4px}
+.lbl{display:flex;gap:6px}.lbl span{flex:1;text-align:center;font-size:12px;color:var(--mute);padding-top:4px}
+.tlkey{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.tlkey b{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+#parties>div{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin-top:10px;font-size:14px}
+.parties .tr{background:var(--panel);height:14px;border-radius:2px}
+.parties .fl{background:var(--red);height:100%;border-radius:2px}
+.parties .n{text-align:right;font-weight:600}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+  <div>
+    <h2>Activity by month</h2>
+    <p class="sub">Items by month first acted on; red share drew an opposition reaction.</p>
+    <div class="tl" id="tl"></div><div class="lbl" id="tll"></div>
+    <div class="tlkey"><span><b style="background:var(--red)"></b>Opposition reacted</span><span><b style="background:var(--green)"></b>No reaction found</span></div>
+  </div>
+  <div class="parties">
+    <h2>Who responded</h2>
+    <p class="sub">Number of items each party is recorded reacting to.</p>
+    <div id="parties"></div>
+  </div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px;align-items:center}
+.tools input,.tools select{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+.tools input{flex:1 1 260px}
+.tools input:focus,.tools select:focus{outline:2px solid var(--green);outline-offset:1px}
+.count{font-size:14px;color:var(--mute)}
+.list{display:grid;gap:14px;margin-top:12px}
+.card{border:1px solid var(--line);border-radius:8px;padding:clamp(14px,2vw,22px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 28px;scroll-margin-top:16px}
+.card.hit{outline:3px solid var(--green)}
+.card header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline}
+.card h3{font-size:19px;line-height:1.25;margin:0;flex:1 1 320px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap;background:var(--panel);color:var(--mute)}
+.p-done{background:var(--greenbg);color:var(--green)}.p-cab{background:var(--amberbg);color:var(--amber)}.p-ann{background:var(--panel);color:var(--mute)}
+dl{margin:0;display:grid;gap:8px;font-size:14px}
+dt{font-size:12px;color:var(--mute);font-weight:600}
+dd{margin:0}
+.opp{align-self:start;background:var(--redbg);border-radius:6px;padding:12px 14px;font-size:14px}
+.opp.none{background:var(--panel);color:var(--mute)}
+.opp b{display:block;font-size:12px;color:var(--red);margin-bottom:4px}
+.opp.none b{color:var(--mute)}
+.src{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.src a{overflow-wrap:anywhere}
+.law{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--greenbg);border-radius:6px;padding:10px 14px;font-size:14px}
+.law a.btn{background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:5px;min-height:40px;display:inline-flex;align-items:center}
+.law a.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.law.na{background:var(--panel);color:var(--mute)}
+.law small{color:var(--mute);font-size:13px}
+.law .more a{margin-right:10px;font-size:13px}
+.date{font-size:13px;color:var(--mute);white-space:nowrap}
+@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section class="band"><div class="wrap">
+  <h2>All laws and policies</h2>
+  <div class="tools">
+    <label for="q" style="position:absolute;left:-9999px">Search</label>
+    <input id="q" type="search" placeholder="Search name, ministry, who it affects, opposition…">
+    <select id="fs" aria-label="Filter by stage"><option value="">All stages</option></select>
+    <select id="fo" aria-label="Filter by opposition reaction"><option value="">Any opposition response</option><option value="y">Opposition reacted</option><option value="n">No reaction found</option></select>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="list" id="list"></div>
+</div></section>
+
+<style>
+.acts{columns:2 380px;column-gap:28px;margin-top:14px;font-size:14px}
+.act{break-inside:avoid;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.act b{font-family:"IBM Plex Sans",sans-serif;color:var(--mute);text-align:right}
+.act.t b{color:var(--green)}
+.act a{color:var(--ink);text-decoration:none}.act a:hover{color:var(--green);text-decoration:underline}
+.act em{font-style:normal;font-size:12px;color:var(--green);font-weight:600;margin-left:6px;white-space:nowrap}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <h2 id="actsh">Every Act passed by parliament in 2026</h2>
+  <p class="sub" id="actsnote">The official list from the Laws of Bangladesh portal. Tap any title for the full gazetted text; ones covered above are marked.</p>
+  <div class="tools"><input id="aq" type="search" placeholder="Search Act titles (Bangla or English)…" aria-label="Search Acts"><span class="count" id="acount"></span></div>
+  <div class="acts" id="acts"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  Compiled from Bangladeshi news outlets (BSS, Prothom Alo, The Daily Star, TBS, Dhaka Tribune, bdnews24, UNB and others) and public statements. Opposition positions are paraphrased as reported; "No reaction found" means none was found in searches, not that none exists. Updated daily.
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STAGES=['Announced','Cabinet approved','In parliament / in progress','Passed by parliament','In force / implemented'];
+const stageOf=s=>{s=s||'';if(/^Announced/i.test(s))return 0;if(/^Cabinet approved|^Ordinance/i.test(s))return 1;if(/^Bill placed|^In progress/i.test(s))return 2;if(/^Passed/i.test(s))return 3;if(/^In force|^Being implemented|^Completed/i.test(s))return 4;return -1};
+const pillCls=i=>i>=3?'p-done':i>=1?'p-cab':'p-ann';
+const reacted=p=>!/^No /i.test(p.opposition_feedback||'');
+const fmt=d=>{if(!d)return'';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+const links=s=>(s||'').split('|').map(x=>x.trim()).filter(x=>/^https?:\/\//.test(x));
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}};
+let D=[];
+const lawBox=p=>{const more=(p.official_links_more||'').split('|').map(x=>x.trim()).filter(x=>/^https?:/.test(x)).map(x=>{const u=x.split(' ')[0],lab=x.slice(u.length).trim().replace(/^\(|\)$/g,'')||host(u);return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(lab)}</a>`}).join('');
+  return /^https?:/.test(p.official_link||'')?`<div class="law"><a class="btn" href="${esc(p.official_link)}" target="_blank" rel="noopener">Read the full official text</a><small>${esc(p.official_source)}</small>${more?`<span class="more">${more}</span>`:''}</div>`:`<div class="law na"><b>Official text:</b>&nbsp;${esc(p.official_source||'Not published yet')}${more?`<span class="more">${more}</span>`:''}</div>`};
+const render=data=>{
+  D=data.policies.slice().sort((a,b)=>(b.latest_action_date||'').localeCompare(a.latest_action_date||''));
+  const n=D.length,done=D.filter(p=>stageOf(p.status)>=3).length,cab=D.filter(p=>[1,2].includes(stageOf(p.status))).length,opp=D.filter(reacted).length;
+  document.getElementById('finding').textContent=`${n} laws and policies since February — the opposition pushed back on ${opp}`;
+  document.getElementById('figs').innerHTML=[[n,'Tracked in total'],[done,'Passed, in force or being implemented'],[cab,'Approved by cabinet or before parliament'],[opp,'Drew an opposition reaction']].map(([v,l])=>`<div class="fg"><div class="num">${v}</div><span>${l}</span></div>`).join('');
+  document.getElementById('meta').textContent=`Last updated ${fmt(data.last_updated)} · coverage from ${fmt(data.coverage_start)}`;
+  document.getElementById('pipe').innerHTML=STAGES.map((st,i)=>{const items=D.filter(p=>stageOf(p.status)===i);return `<div class="stage"><h3>${st}<b class="num">${items.length}</b></h3><div class="chips">${items.map(p=>`<button class="chip${reacted(p)?' rx':''}" data-id="${esc(p.id)}">${esc(p.name)}<small>${esc(fmt(p.latest_action_date))}</small></button>`).join('')||'<span class="sub" style="font-size:13px">None yet</span>'}</div></div>`}).join('');
+  // months
+  const ms=[];const s=new Date(2026,1,1);const now=new Date();const last=data.last_updated?new Date(...data.last_updated.split('-').map((v,i)=>i==1?v-1:+v)):now;
+  for(let d=new Date(s);d<=last;d.setMonth(d.getMonth()+1))ms.push([d.getFullYear(),d.getMonth()]);
+  const cnt=ms.map(([y,m])=>{const k=`${y}-${String(m+1).padStart(2,'0')}`;const its=D.filter(p=>(p.first_action_date||'').startsWith(k));return [its.length,its.filter(reacted).length]});
+  const mx=Math.max(1,...cnt.map(c=>c[0]));
+  document.getElementById('tl').innerHTML=cnt.map(([t,r])=>`<div class="mo"><div class="v">${t||''}</div><div class="bar" style="height:${t/mx*80}%"><div class="g" style="flex:${t-r}"></div><div class="r" style="flex:${r}"></div></div></div>`).join('');
+  document.getElementById('tll').innerHTML=ms.map(([y,m])=>`<span>${new Date(y,m,1).toLocaleDateString('en-GB',{month:'short'})}</span>`).join('');
+  // parties
+  const P={};D.forEach(p=>(p.opposition_parties||'').split(/;|,/).map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(x=>x&&!/^none/i.test(x)).forEach(x=>{x=/11-party/i.test(x)?'11-party alliance (joint)':x;P[x]=(P[x]||0)+1}));
+  const pa=Object.entries(P).sort((a,b)=>b[1]-a[1]).slice(0,6),pm=Math.max(1,...pa.map(x=>x[1]));
+  document.getElementById('parties').innerHTML=pa.map(([k,v])=>`<div><span>${esc(k)}</span><span class="tr"><span class="fl" style="display:block;width:${v/pm*100}%"></span></span><span class="n">${v}</span></div>`).join('');
+  const fs=document.getElementById('fs');fs.innerHTML='<option value="">All stages</option>'+STAGES.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
+  list();
+  A=(data.acts_2026&&data.acts_2026.acts||[]).slice().sort((a,b)=>b.act_no-a.act_no);
+  if(data.acts_2026){document.getElementById('actsh').textContent=`All ${A.length} Acts passed by parliament in 2026`;document.getElementById('actsnote').innerHTML=`Official list from the <a href="${esc(data.acts_2026.source)}" target="_blank" rel="noopener">Laws of Bangladesh portal</a> (checked ${esc(fmt(data.acts_2026.checked))}). Tap any title for its full gazetted text; Acts covered in detail above are marked in green.`}
+  alist();
+};
+let A=[];
+const alist=()=>{const q=document.getElementById('aq').value.trim().toLowerCase();const r=A.filter(a=>!q||(a.title+' '+a.act_no).toLowerCase().includes(q));
+  document.getElementById('acount').textContent=`${r.length} of ${A.length}`;
+  document.getElementById('acts').innerHTML=r.map(a=>`<div class="act${a.tracked_as?' t':''}"><b>${a.act_no}</b><span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>${a.tracked_as?`<em>Covered above</em>`:''}</span></div>`).join('')||'<p class="sub">No Act matches.</p>'};
+const list=()=>{
+  const q=document.getElementById('q').value.trim().toLowerCase(),f=document.getElementById('fs').value,o=document.getElementById('fo').value;
+  const rows=D.filter(p=>(f===''||stageOf(p.status)==+f)&&(o===''||(o==='y')===reacted(p))&&(!q||Object.values(p).join(' ').toLowerCase().includes(q)));
+  document.getElementById('count').textContent=`${rows.length} of ${D.length} shown`;
+  document.getElementById('list').innerHTML=rows.map(p=>{const i=stageOf(p.status),r=reacted(p);
+    const os=links(p.opposition_sources),ot=links(p.other_sources);
+    return `<article class="card" id="c-${esc(p.id)}"><header><h3>${esc(p.name)}</h3><span class="pill ${pillCls(i)}">${esc(p.status)}</span><span class="date">${esc(fmt(p.latest_action_date))}</span></header>
+    <dl><div><dt>What it does</dt><dd>${esc(p.summary)}</dd></div><div><dt>Who uses / is affected</dt><dd>${esc(p.users)}</dd></div><div><dt>Ministry · type</dt><dd>${esc(p.ministry)} · ${esc(p.type)}</dd></div><div><dt>Latest step</dt><dd>${esc(p.latest_action)}${p.first_action_date?` (first acted on ${esc(fmt(p.first_action_date))})`:''}</dd></div></dl>
+    <div class="opp${r?'':' none'}"><b>${r?'Opposition feedback — '+esc(p.opposition_parties):'Opposition feedback'}</b>${esc(p.opposition_feedback)}</div>
+    ${lawBox(p)}
+    <div class="src">${/^https?:/.test(p.details_link||'')?`<a href="${esc(p.details_link)}" target="_blank" rel="noopener"><b>News report</b></a>`:''}${os.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">Opposition: ${esc(host(u))}</a>`).join('')}${ot.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('')}<span>Reliability: ${esc(p.reliability)}</span></div></article>`}).join('')||'<p class="sub">Nothing matches these filters.</p>';
+};
+document.getElementById('aq').addEventListener('input',alist);
+['q','fs','fo'].forEach(id=>document.getElementById(id).addEventListener('input',list));
+document.getElementById('pipe').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
+  document.getElementById('q').value='';document.getElementById('fs').value='';document.getElementById('fo').value='';list();
+  const c=document.getElementById('c-'+b.dataset.id);if(!c)return;document.querySelectorAll('.card.hit').forEach(x=>x.classList.remove('hit'));c.classList.add('hit');c.scrollIntoView({behavior:'smooth',block:'start'})});
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(e=>{document.getElementById('meta').textContent='Could not load the data file ('+e.message+'). Please refresh.'});
+}
+</script>
+</body>
+</html>
