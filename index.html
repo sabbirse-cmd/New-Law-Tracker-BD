@@ -61,7 +61,7 @@ h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0}
 </div></header>
 <section class="band hero" id="top"><div class="wrap">
   <div><h1 id="finding">Laws and policies of the BNP government</h1>
-  <p>Every law, ordinance, bill, policy and major programme announced, approved or passed since the government took office on 17 February 2026 — plus major Bangladesh Bank decisions — with the official text and how the opposition responded.</p>
+  <p>Every law, ordinance, bill, policy and major programme announced, approved or passed since the government took office on 17 February 2026 — plus major Bangladesh Bank decisions — with the official policy and how the opposition responded.</p>
   <div class="meta" id="meta">Loading data…</div></div>
   <div class="figs" id="figs"></div>
 </div></section>
@@ -207,7 +207,7 @@ footer p{margin:0 0 10px}
 <footer class="band" id="about"><div class="wrap">
   <h2>About this tracker</h2>
   <div class="cols">
-    <div><p>Covers laws, ordinances, bills, national policies, budget and tax measures and major programmes of the government that took office on 17 February 2026, plus major Bangladesh Bank decisions. Bangladesh Bank is the central bank and is legally separate from the cabinet.</p><p>Official texts link to the Laws of Bangladesh portal (bdlaws.minlaw.gov.bd), ministry websites and bb.org.bd.</p></div>
+    <div><p>Covers laws, ordinances, bills, national policies, budget and tax measures and major programmes of the government that took office on 17 February 2026, plus major Bangladesh Bank decisions. Bangladesh Bank is the central bank and is legally separate from the cabinet.</p><p>Official policy documents link to the Laws of Bangladesh portal (bdlaws.minlaw.gov.bd), ministry websites and bb.org.bd.</p></div>
     <div><p>"Opposition" means the parties outside government — mainly the Jamaat-e-Islami-led alliance in parliament, including NCP. Positions are paraphrased from news reports and public statements; criticism from non-party groups is labelled as context.</p><p>"No response found" means none was found in searches, not that none exists. Approximate dates are marked.</p></div>
     <div><p>Updated daily from Bangladeshi news outlets (BSS, Prothom Alo, The Daily Star, TBS, Dhaka Tribune, bdnews24, UNB and others) and official sources.</p><p id="foot">Data file: <a href="data.json">data.json</a></p></div>
   </div>
@@ -262,7 +262,7 @@ const card=p=>{const i=stageOf(p.status),r=reacted(p),bb=isBB(p);
   return `<article class="card" id="c-${esc(p.id)}"><div class="ch"><h3>${esc(p.name)}</h3><span class="pill ${i>=3?'p-done':i>=1?'p-cab':''}">${esc(p.status)}</span>${bb?'<span class="pill p-bb">Bangladesh Bank</span>':''}<span class="date">Latest step ${esc(fmt(p.latest_action_date))}</span></div>
   <div class="cb"><dl><div><dt>What it does</dt><dd>${esc(p.summary)}</dd></div><div><dt>Who it affects</dt><dd>${esc(p.users)}</dd></div><div><dt>Latest step</dt><dd>${esc(p.latest_action)}</dd></div><div><dt>Ministry · type</dt><dd>${esc(p.ministry)} · ${esc(p.type)}</dd></div></dl>
   <div class="opp${r?'':' none'}"><b>${r?'Opposition response — '+esc(p.opposition_parties):'Opposition response'}</b>${esc(p.opposition_feedback)}</div></div>
-  <div class="cf">${/^https?:/.test(p.official_link||'')?`<a class="btn" href="${esc(p.official_link)}" target="_blank" rel="noopener">Read the official text ↗</a><span class="offsrc">${esc(p.official_source)}</span>`:`<span class="nolaw"><b>Official text:</b> ${esc(p.official_source||'Not published yet')}</span>`}
+  <div class="cf">${/^https?:/.test(p.official_link||'')?`<a class="btn" href="${esc(p.official_link)}" target="_blank" rel="noopener">Read the official policy ↗</a><span class="offsrc">${esc(p.official_source)}</span>`:`<span class="nolaw"><b>Official policy:</b> ${esc(p.official_source||'Not published yet')}</span>`}
   <details class="src"><summary>Sources (${srcs.length}) · ${esc(p.reliability)}</summary><ul>${srcs.join('')}</ul></details></div></article>`};
 
 const list=()=>{const q=$('q').value.trim().toLowerCase(),f=$('fs').value,o=$('fo').value,so=$('so').value;
@@ -279,7 +279,7 @@ const render=data=>{DATA=data;
   D=data.policies.slice().sort((a,b)=>(b.latest_action_date||'').localeCompare(a.latest_action_date||''));
   const n=D.length,done=D.filter(p=>stageOf(p.status)>=3).length,pend=D.filter(p=>[0,1,2].includes(stageOf(p.status))).length,opp=D.filter(reacted).length,off=D.filter(p=>/^https?:/.test(p.official_link||'')).length;
   $('finding').textContent=`${n} laws and policies since February — the opposition pushed back on ${opp}`;
-  $('figs').innerHTML=[[n,'Tracked in total','',''],[done,'Passed, in force or being implemented','fs','done'],[pend,'Announced, at cabinet or before parliament','fs','pend'],[opp,'Drew an opposition response','fo','y'],[off,'With the official text linked','','']].map(([v,l,k,val])=>`<button class="fg" data-k="${k}" data-v="${val}"><span class="num">${v}</span><span>${l}</span></button>`).join('');
+  $('figs').innerHTML=[[n,'Tracked in total','',''],[done,'Passed, in force or being implemented','fs','done'],[pend,'Announced, at cabinet or before parliament','fs','pend'],[opp,'Drew an opposition response','fo','y'],[off,'With the official policy linked','','']].map(([v,l,k,val])=>`<button class="fg" data-k="${k}" data-v="${val}"><span class="num">${v}</span><span>${l}</span></button>`).join('');
   $('meta').textContent=`Last updated ${fmt(data.last_updated)} · coverage from ${fmt(data.coverage_start)}`;
   $('fs').innerHTML='<option value="">All stages</option><option value="done">Passed or in force</option><option value="pend">Not yet passed</option>'+STAGES.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
   $('lt').innerHTML=D.slice(0,6).map(p=>`<button class="lt" data-id="${esc(p.id)}"><time>${esc(fmt(p.latest_action_date))}</time><b>${esc(p.name)}</b><span>${esc(p.latest_action)}</span></button>`).join('');
