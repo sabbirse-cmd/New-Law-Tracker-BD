@@ -3,224 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BNP Government Policy Tracker</title>
+<title>New Law Tracker BD</title>
+<meta name="description" content="Laws, ordinances, policies and Bangladesh Bank decisions since 17 February 2026 — with official texts and the opposition's response.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a parliamentary order paper, dense and neutral
-   IDEA the legislative pipeline — each law travels from announcement to cabinet, parliament and the gazette
-   PICTURE a five-stage pipeline board with every law as a chip in its stage, opposed ones marked red
-   COLOUR white paper, ink, deep national green for government action, signal red for opposition reaction
-   TYPE IBM Plex Sans 600 for headings and figures, Inter for text
-   LAYOUT finding + figures across the top, pipeline full width beneath; phone: stages stack as rows */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1513);--ink:light-dark(#121816,#e8eeeb);--mute:light-dark(#5b6762,#9fb0a9);--line:light-dark(#dfe5e2,#26302c);--panel:light-dark(#f3f6f4,#16201c);--green:light-dark(#006a4e,#3fbf8f);--greenbg:light-dark(#e3f1ec,#12302a);--red:light-dark(#c8102e,#ff6b7d);--redbg:light-dark(#fbe9ec,#3a1820);--amber:light-dark(#8a5a00,#f0b44c);--amberbg:light-dark(#fdf1d8,#33270f)}
+/* VOICE work: a public register of the state's law-making, neutral and dense like a parliamentary order paper
+   IDEA the legislative journey — every item travels from announcement to cabinet, parliament and the gazette
+   PICTURE a swimlane timeline: five stage lanes across Feb–Dec 2026, one dot per law, red ring = opposition responded
+   COLOUR white paper, ink, deep national green #006a4e for government action, signal red #c8102e for opposition response
+   TYPE IBM Plex Sans 600/700 for headings and figures, Inter + Hind Siliguri for text
+   LAYOUT slim masthead, green finding band with figures, full-width timeline, latest moves, then the explorer; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1412);--ink:light-dark(#111816,#e6ede9);--mute:light-dark(#56645e,#9db0a8);--line:light-dark(#dde4e1,#25302b);--panel:light-dark(#f2f6f4,#151e1a);--green:light-dark(#006a4e,#3cc28f);--gdeep:light-dark(#004d39,#0f3a2c);--greenbg:light-dark(#e1f0ea,#12302a);--red:light-dark(#c8102e,#ff6b7d);--redbg:light-dark(#fbe8eb,#3a1820);--amber:light-dark(#8a5a00,#f0b44c);--amberbg:light-dark(#fdf0d5,#33270f);--blue:light-dark(#2b5ea8,#7fa8ea);--bluebg:light-dark(#e6eefa,#17233a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,'Hind Siliguri',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.num{font-family:"IBM Plex Sans",Inter,sans-serif;letter-spacing:-.02em}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,'Hind Siliguri',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.brand{font-family:"IBM Plex Sans",Inter,sans-serif;letter-spacing:-.02em}
 a{color:var(--green)}
-.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
+.band{padding:clamp(26px,3.6vw,52px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px;max-width:72ch}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--green);color:#fff}
-.top h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 10px;text-wrap:balance;max-width:20ch}
-.top p{margin:0;color:#d6ece4;max-width:68ch}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.25);margin-top:26px;border:1px solid rgba(255,255,255,.25)}
-.fg{background:var(--green);padding:14px 16px}
-.fg .num{font-size:clamp(28px,3.4vw,40px);font-weight:700;line-height:1}
-.fg span{display:block;font-size:13px;color:#d6ece4;margin-top:6px}
-.meta{font-size:13px;color:#cfe6dd;margin-top:14px}
+.mast{z-index:20;background:var(--gdeep);color:#fff;padding:10px max(5vw,16px)}
+.mast .wrap{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:19px;display:flex;align-items:baseline;gap:10px;color:#fff;text-decoration:none}
+.brand small{font-family:'Hind Siliguri',sans-serif;font-weight:400;font-size:15px;color:#bfe3d5;letter-spacing:0}
+.mast nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.mast nav a{color:#e3f3ec;text-decoration:none;font-size:14px;padding:8px 10px;border-radius:5px}
+.mast nav a:hover,.mast nav a:focus-visible{background:rgba(255,255,255,.12);outline:none}
+@media(min-width:700px){.mast{position:sticky;top:0}}
+@media(max-width:600px){.mast nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.mast nav a{flex:none}}
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.hero h1{font-size:clamp(30px,4.2vw,50px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p{margin:0;color:#d8eee5;max-width:70ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.22);border-radius:8px;overflow:hidden}
+.figs .fg:first-child{grid-column:1/-1;background:var(--gdeep)}
+.figs .fg:first-child .num{font-size:clamp(40px,5vw,60px)}
+.fg{background:var(--green);padding:14px 16px;border:0;color:#fff;text-align:left;font:inherit;cursor:pointer}
+.fg:hover,.fg:focus-visible{background:#0a7a5b;outline:none}
+.fg .num{font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1;display:block}
+.fg span{display:block;font-size:13px;color:#d8eee5;margin-top:6px}
+.meta{font-size:13px;color:#cbe7dc;margin-top:16px}
 </style>
-<header class="band top"><div class="wrap">
-  <h1 id="finding">Laws and policies of the BNP government</h1>
-  <p>Every law, ordinance, bill, policy and major programme the government has announced, approved or passed since it took office on 17 February 2026, with how the opposition responded.</p>
-  <div class="figs" id="figs"></div>
-  <div class="meta" id="meta">Loading data…</div>
+<header class="mast"><div class="wrap">
+  <a class="brand" href="#top">New Law Tracker BD <small>নতুন আইন ট্র্যাকার</small></a>
+  <nav aria-label="Sections"><a href="#journey">Journey</a><a href="#latest">Latest</a><a href="#explore">All items</a><a href="#acts">2026 Acts</a><a href="#about">About</a></nav>
 </div></header>
-
-<style>
-.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
-.stage{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px}
-.stage h3{margin:0;font-size:16px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.stage h3 b{font-size:26px;color:var(--green)}
-.stage .arrow{font-size:13px;color:var(--mute);margin:-4px 0 2px}
-.chips{display:flex;flex-direction:column;gap:6px}
-.chip{all:unset;cursor:pointer;display:block;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:7px 9px;font-size:13px;line-height:1.35}
-.chip:hover,.chip:focus-visible{border-color:var(--green);outline:2px solid var(--green);outline-offset:-1px}
-.chip.rx{border-left:4px solid var(--red)}
-.chip small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
-.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin-top:12px}
-.key i{display:inline-block;width:14px;height:12px;border:1px solid var(--line);border-left:4px solid var(--red);vertical-align:-1px;margin-right:6px;background:var(--bg)}
-h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0}
-.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
-@media(max-width:900px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.pipe{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band"><div class="wrap">
-  <h2>Where each law stands</h2>
-  <p class="sub">From announcement to cabinet, parliament and enforcement. Tap any item for its full details.</p>
-  <div class="pipe" id="pipe"></div>
-  <div class="key"><span><i></i>Opposition has reacted</span><span>Sorted newest first in each stage</span></div>
+<section class="band hero" id="top"><div class="wrap">
+  <div><h1 id="finding">Laws and policies of the BNP government</h1>
+  <p>Every law, ordinance, bill, policy and major programme announced, approved or passed since the government took office on 17 February 2026 — plus major Bangladesh Bank decisions — with the official text and how the opposition responded.</p>
+  <div class="meta" id="meta">Loading data…</div></div>
+  <div class="figs" id="figs"></div>
 </div></section>
 
 <style>
-.tl{display:flex;align-items:flex-end;gap:6px;height:170px;margin-top:16px;border-bottom:1px solid var(--ink)}
-.mo{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
-.bar{width:100%;max-width:56px;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
-.bar .g{background:var(--green)}.bar .r{background:var(--red)}
-.mo .v{font-size:13px;font-weight:600;margin-bottom:4px}
-.lbl{display:flex;gap:6px}.lbl span{flex:1;text-align:center;font-size:12px;color:var(--mute);padding-top:4px}
-.tlkey{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
-.tlkey b{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
-.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
-#parties>div{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin-top:10px;font-size:14px}
-.parties .tr{background:var(--panel);height:14px;border-radius:2px}
-.parties .fl{background:var(--red);height:100%;border-radius:2px}
-.parties .n{text-align:right;font-weight:600}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;height:clamp(300px,34vw,380px);margin-top:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig svg text{font:12px Inter,sans-serif;fill:var(--mute)}
+.fig svg .lane{font:600 13px "IBM Plex Sans",sans-serif;fill:var(--ink)}
+.fig svg .dot{cursor:pointer}
+.fig svg .dot:hover circle,.fig svg .dot:focus circle{stroke:var(--ink);stroke-width:2.5}
+.fig svg .dot:focus{outline:none}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:5px;max-width:280px;opacity:0;transition:opacity .12s;z-index:2}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
 </style>
-<section class="band" style="background:var(--panel)"><div class="wrap two">
-  <div>
-    <h2>Activity by month</h2>
-    <p class="sub">Items by month first acted on; red share drew an opposition reaction.</p>
-    <div class="tl" id="tl"></div><div class="lbl" id="tll"></div>
-    <div class="tlkey"><span><b style="background:var(--red)"></b>Opposition reacted</span><span><b style="background:var(--green)"></b>No reaction found</span></div>
-  </div>
-  <div class="parties">
-    <h2>Who responded</h2>
-    <p class="sub">Number of items each party is recorded reacting to.</p>
-    <div id="parties"></div>
-  </div>
+<section class="band" id="journey"><div class="wrap">
+  <h2>The legislative journey</h2>
+  <p class="sub">Each dot is one law or policy, placed at the date of its latest step and in the stage it has reached. Tap a dot to open its details.</p>
+  <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Timeline of laws and policies by stage"></svg><div class="tip" id="tip"></div></div>
+  <div class="legend"><span><i style="background:var(--green)"></i>Government law or policy</span><span><i style="background:var(--blue)"></i>Bangladesh Bank</span><span><i style="background:var(--bg);border:3px solid var(--red)"></i>Opposition responded</span></div>
 </div></section>
 
 <style>
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px;align-items:center}
+.latest{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:16px}
+.lt{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.lt:hover,.lt:focus-visible{border-color:var(--green);outline:2px solid var(--green);outline-offset:-1px}
+.lt time{font-size:13px;color:var(--mute);font-weight:600}
+.lt b{font-family:"IBM Plex Sans",sans-serif;font-size:16px;line-height:1.3}
+.lt span{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="latest" style="background:var(--panel)"><div class="wrap">
+  <h2>Latest moves</h2>
+  <p class="sub">The six most recent steps across all tracked items.</p>
+  <div class="latest" id="lt"></div>
+</div></section>
+
+<style>
+.chipsrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.fchip{font:500 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.fchip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.fchip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.fchip em{font-style:normal;opacity:.7;margin-left:4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 6px;align-items:center}
 .tools input,.tools select{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
 .tools input{flex:1 1 260px}
 .tools input:focus,.tools select:focus{outline:2px solid var(--green);outline-offset:1px}
 .count{font-size:14px;color:var(--mute)}
 .list{display:grid;gap:14px;margin-top:12px}
-.card{border:1px solid var(--line);border-radius:8px;padding:clamp(14px,2vw,22px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 28px;scroll-margin-top:16px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;scroll-margin-top:80px;background:var(--bg)}
 .card.hit{outline:3px solid var(--green)}
-.card header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline}
-.card h3{font-size:19px;line-height:1.25;margin:0;flex:1 1 320px}
-.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap;background:var(--panel);color:var(--mute)}
-.p-done{background:var(--greenbg);color:var(--green)}.p-cab{background:var(--amberbg);color:var(--amber)}.p-ann{background:var(--panel);color:var(--mute)}
-dl{margin:0;display:grid;gap:8px;font-size:14px}
+.ch{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:16px 18px 0}
+.ch h3{font-size:clamp(17px,1.6vw,20px);line-height:1.25;margin:0;flex:1 1 100%}
+.pill{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap;background:var(--panel);color:var(--mute)}
+.p-done{background:var(--greenbg);color:var(--green)}.p-cab{background:var(--amberbg);color:var(--amber)}.p-bb{background:var(--bluebg);color:var(--blue)}
+.date{font-size:13px;color:var(--mute);white-space:nowrap}
+.cb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 28px;padding:14px 18px 16px}
+dl{margin:0;display:grid;gap:10px;font-size:14px}
 dt{font-size:12px;color:var(--mute);font-weight:600}
-dd{margin:0}
-.opp{align-self:start;background:var(--redbg);border-radius:6px;padding:12px 14px;font-size:14px}
+dd{margin:2px 0 0}
+.opp{background:var(--redbg);border-radius:8px;padding:12px 14px;font-size:14px;align-self:start}
 .opp.none{background:var(--panel);color:var(--mute)}
 .opp b{display:block;font-size:12px;color:var(--red);margin-bottom:4px}
 .opp.none b{color:var(--mute)}
-.src{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
-.src a{overflow-wrap:anywhere}
-.law{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--greenbg);border-radius:6px;padding:10px 14px;font-size:14px}
-.law a.btn{background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:5px;min-height:40px;display:inline-flex;align-items:center}
-.law a.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.law.na{background:var(--panel);color:var(--mute)}
-.law small{color:var(--mute);font-size:13px}
-.law .more a{margin-right:10px;font-size:13px}
-.date{font-size:13px;color:var(--mute);white-space:nowrap}
-@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}}
-footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.cf{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 18px;background:var(--panel);border-top:1px solid var(--line);font-size:14px}
+.btn{background:var(--green);color:#fff!important;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:6px;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.nolaw{color:var(--mute);font-size:13px}
+.offsrc{font-size:13px;color:var(--mute);flex:1 1 260px}
+details.src{flex:1 1 100%;font-size:13px}
+details.src summary{cursor:pointer;color:var(--green);font-weight:600;min-height:32px;display:flex;align-items:center}
+details.src ul{margin:6px 0 0;padding-left:18px;display:grid;gap:4px}
+details.src a{overflow-wrap:anywhere}
+@media(max-width:760px){.cb{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band"><div class="wrap">
+<section class="band" id="explore"><div class="wrap">
   <h2>All laws and policies</h2>
+  <p class="sub">Filter by area, stage or opposition response, or search any word — a ministry, a party, who it affects.</p>
+  <div class="chipsrow" id="areas" role="group" aria-label="Filter by area"></div>
   <div class="tools">
     <label for="q" style="position:absolute;left:-9999px">Search</label>
     <input id="q" type="search" placeholder="Search name, ministry, who it affects, opposition…">
-    <select id="fs" aria-label="Filter by stage"><option value="">All stages</option></select>
-    <select id="fo" aria-label="Filter by opposition reaction"><option value="">Any opposition response</option><option value="y">Opposition reacted</option><option value="n">No reaction found</option></select>
+    <select id="fs" aria-label="Filter by stage"></select>
+    <select id="fo" aria-label="Filter by opposition response"><option value="">Any opposition response</option><option value="y">Opposition responded</option><option value="n">No response found</option></select>
+    <select id="so" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">A–Z</option></select>
     <span class="count" id="count"></span>
   </div>
   <div class="list" id="list"></div>
 </div></section>
 
 <style>
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.tl{display:flex;align-items:flex-end;gap:6px;height:170px;margin-top:16px;border-bottom:1px solid var(--ink)}
+.mo{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar{width:100%;max-width:52px;display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden}
+.bar .g{background:var(--green)}.bar .r{background:var(--red)}
+.mo .v{font-size:13px;font-weight:600;margin-bottom:4px}
+.lbl{display:flex;gap:6px}.lbl span{flex:1;text-align:center;font-size:12px;color:var(--mute);padding-top:4px}
+.tlkey{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.tlkey b{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+#parties>div{display:grid;grid-template-columns:10em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin-top:12px;font-size:14px}
+#parties .tr{background:var(--bg);border:1px solid var(--line);height:16px;border-radius:3px}
+#parties .fl{background:var(--red);height:100%;border-radius:2px;display:block}
+#parties .n{text-align:right;font-weight:600}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+  <div>
+    <h2>Activity by month</h2>
+    <p class="sub">Items by the month they were first acted on; the red share drew an opposition response.</p>
+    <div class="tl" id="tl"></div><div class="lbl" id="tll"></div>
+    <div class="tlkey"><span><b style="background:var(--red)"></b>Opposition responded</span><span><b style="background:var(--green)"></b>No response found</span></div>
+  </div>
+  <div>
+    <h2>Who responded</h2>
+    <p class="sub">Number of items each party is recorded responding to.</p>
+    <div id="parties"></div>
+  </div>
+</div></section>
+
+<style>
 .acts{columns:2 380px;column-gap:28px;margin-top:14px;font-size:14px}
-.act{break-inside:avoid;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.act{break-inside:avoid;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
 .act b{font-family:"IBM Plex Sans",sans-serif;color:var(--mute);text-align:right}
 .act.t b{color:var(--green)}
 .act a{color:var(--ink);text-decoration:none}.act a:hover{color:var(--green);text-decoration:underline}
 .act em{font-style:normal;font-size:12px;color:var(--green);font-weight:600;margin-left:6px;white-space:nowrap}
 </style>
-<section class="band" style="background:var(--panel)"><div class="wrap">
+<section class="band" id="acts"><div class="wrap">
   <h2 id="actsh">Every Act passed by parliament in 2026</h2>
-  <p class="sub" id="actsnote">The official list from the Laws of Bangladesh portal. Tap any title for the full gazetted text; ones covered above are marked.</p>
+  <p class="sub" id="actsnote">The official list from the Laws of Bangladesh portal.</p>
   <div class="tools"><input id="aq" type="search" placeholder="Search Act titles (Bangla or English)…" aria-label="Search Acts"><span class="count" id="acount"></span></div>
-  <div class="acts" id="acts"></div>
+  <div class="acts" id="actsl"></div>
 </div></section>
 
-<footer class="band"><div class="wrap">
-  Compiled from Bangladeshi news outlets (BSS, Prothom Alo, The Daily Star, TBS, Dhaka Tribune, bdnews24, UNB and others) and public statements. Opposition positions are paraphrased as reported; "No reaction found" means none was found in searches, not that none exists. Updated daily.
+<style>
+footer{background:var(--gdeep);color:#d4ebe2;font-size:14px}
+footer h2{color:#fff;font-size:22px}
+footer a{color:#fff}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 40px;margin-top:12px}
+footer p{margin:0 0 10px}
+</style>
+<footer class="band" id="about"><div class="wrap">
+  <h2>About this tracker</h2>
+  <div class="cols">
+    <div><p>Covers laws, ordinances, bills, national policies, budget and tax measures and major programmes of the government that took office on 17 February 2026, plus major Bangladesh Bank decisions. Bangladesh Bank is the central bank and is legally separate from the cabinet.</p><p>Official texts link to the Laws of Bangladesh portal (bdlaws.minlaw.gov.bd), ministry websites and bb.org.bd.</p></div>
+    <div><p>"Opposition" means the parties outside government — mainly the Jamaat-e-Islami-led alliance in parliament, including NCP. Positions are paraphrased from news reports and public statements; criticism from non-party groups is labelled as context.</p><p>"No response found" means none was found in searches, not that none exists. Approximate dates are marked.</p></div>
+    <div><p>Updated daily from Bangladeshi news outlets (BSS, Prothom Alo, The Daily Star, TBS, Dhaka Tribune, bdnews24, UNB and others) and official sources.</p><p id="foot">Data file: <a href="data.json">data.json</a></p></div>
+  </div>
 </div></footer>
 
 <script>
 {
+const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STAGES=['Announced','Cabinet approved','In parliament / in progress','Passed by parliament','In force / implemented'];
+const SHORT=['Announced','Cabinet','Parliament','Passed','In force'];
 const stageOf=s=>{s=s||'';if(/^Announced/i.test(s))return 0;if(/^Cabinet approved|^Ordinance/i.test(s))return 1;if(/^Bill placed|^In progress/i.test(s))return 2;if(/^Passed/i.test(s))return 3;if(/^In force|^Being implemented|^Completed/i.test(s))return 4;return -1};
-const pillCls=i=>i>=3?'p-done':i>=1?'p-cab':'p-ann';
+const AREAS=[['all','All'],['act','Acts & ordinances'],['pol','Policies & programmes'],['bb','Bangladesh Bank'],['bud','Budget & tax']];
+const areaOf=p=>{const t=(p.type||'')+' '+(p.ministry||'');if(/Bangladesh Bank/i.test(p.ministry||'')&&!/^Act|Acts/.test(p.type||''))return 'bb';if(/budget|finance act|tax/i.test(p.type||''))return 'bud';if(/Act|Ordinance|Bill|Legislative|Constitution/i.test(p.type||''))return 'act';return 'pol'};
+const isBB=p=>/Bangladesh Bank/i.test(p.ministry||'');
 const reacted=p=>!/^No /i.test(p.opposition_feedback||'');
-const fmt=d=>{if(!d)return'';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+const pd=d=>{if(!d)return null;const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd)};
+const fmt=d=>{const x=pd(d);return x?x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):''};
 const links=s=>(s||'').split('|').map(x=>x.trim()).filter(x=>/^https?:\/\//.test(x));
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}};
-let D=[];
-const lawBox=p=>{const more=(p.official_links_more||'').split('|').map(x=>x.trim()).filter(x=>/^https?:/.test(x)).map(x=>{const u=x.split(' ')[0],lab=x.slice(u.length).trim().replace(/^\(|\)$/g,'')||host(u);return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(lab)}</a>`}).join('');
-  return /^https?:/.test(p.official_link||'')?`<div class="law"><a class="btn" href="${esc(p.official_link)}" target="_blank" rel="noopener">Read the full official text</a><small>${esc(p.official_source)}</small>${more?`<span class="more">${more}</span>`:''}</div>`:`<div class="law na"><b>Official text:</b>&nbsp;${esc(p.official_source||'Not published yet')}${more?`<span class="more">${more}</span>`:''}</div>`};
-const render=data=>{
+let D=[],A=[],DATA=null,area='all';
+const go=id=>{['q','fs','fo'].forEach(k=>$(k).value='');area='all';chips();list();const c=$('c-'+id);if(!c)return;document.querySelectorAll('.card.hit').forEach(x=>x.classList.remove('hit'));c.classList.add('hit');c.scrollIntoView({behavior:'smooth',block:'start'})};
+
+const chips=()=>{$('areas').innerHTML=AREAS.map(([k,l])=>`<button class="fchip" data-a="${k}" aria-pressed="${area===k}">${l}<em>${k==='all'?D.length:D.filter(p=>areaOf(p)===k).length}</em></button>`).join('')};
+
+const draw=()=>{
+  const s=$('chart');if(!D.length)return;const W=s.clientWidth,H=s.clientHeight,narrow=W<560;
+  const L=narrow?94:150,R=18,T=14,B=30,lh=(H-T-B)/5;
+  const t0=new Date(2026,1,17).getTime(),t1=Math.max(pd(DATA.last_updated).getTime(),...D.map(p=>pd(p.latest_action_date).getTime()))+86400000*6;
+  const x=d=>L+(pd(d).getTime()-t0)/(t1-t0)*(W-L-R);
+  let g='';
+  for(let i=0;i<5;i++){const y=T+(4-i)*lh;g+=`<rect x="0" y="${y}" width="${W}" height="${lh}" fill="${i%2?'transparent':'var(--panel)'}"/><text class="lane" x="10" y="${y+lh/2+4}">${narrow?SHORT[i]:STAGES[i].replace(' / in progress','')}</text>`}
+  for(let m=1;m<12;m++){const d=new Date(2026,m,1);if(d.getTime()<t0||d.getTime()>t1)continue;const xx=L+(d.getTime()-t0)/(t1-t0)*(W-L-R);if(narrow&&m%2)continue;g+=`<line x1="${xx}" x2="${xx}" y1="${T}" y2="${H-B}" stroke="var(--line)"/><text x="${xx}" y="${H-10}" text-anchor="middle">${d.toLocaleDateString('en-GB',{month:'short'})}</text>`}
+  const placed={};const rr=narrow?5.5:7;
+  D.slice().sort((a,b)=>(a.latest_action_date||'').localeCompare(b.latest_action_date||'')).forEach(p=>{const i=stageOf(p.status);if(i<0)return;
+    const cx=x(p.latest_action_date),key=i;placed[key]=placed[key]||[];let k=0;const yc=T+(4-i)*lh+lh/2;
+    const offs=[0,-1,1,-2,2];let cy=yc,cx2=cx;outer:for(let h=0;h<6;h++){for(k=0;k<offs.length;k++){cy=yc+offs[k]*rr*2.1;cx2=cx+h*rr*2.1;if(!placed[key].some(q=>Math.hypot(q[0]-cx2,q[1]-cy)<rr*2.05))break outer}}
+    placed[key].push([cx2,cy]);const col=isBB(p)?'var(--blue)':'var(--green)';
+    g+=`<g class="dot" tabindex="0" role="button" data-id="${esc(p.id)}" aria-label="${esc(p.name)}">${reacted(p)?`<circle cx="${cx2}" cy="${cy}" r="${rr+3}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`:''}<circle cx="${cx2}" cy="${cy}" r="${rr}" fill="${col}"/></g>`});
+  s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe($('chart'));
+const tip=$('tip');
+$('chart').addEventListener('pointermove',e=>{const g=e.target.closest('.dot');if(!g){tip.style.opacity=0;return}const p=D.find(q=>q.id===g.dataset.id);const r=$('fig').getBoundingClientRect();tip.textContent='';const b=document.createElement('b');b.textContent=p.name;tip.append(b,document.createElement('br'),`${p.status} · ${fmt(p.latest_action_date)}`);tip.style.opacity=1;let lx=e.clientX-r.left+12;if(lx>r.width-290)lx=e.clientX-r.left-292;tip.style.left=Math.max(4,lx)+'px';tip.style.top=(e.clientY-r.top+12)+'px'});
+$('chart').addEventListener('pointerleave',()=>tip.style.opacity=0);
+$('chart').addEventListener('click',e=>{const g=e.target.closest('.dot');if(g)go(g.dataset.id)});
+$('chart').addEventListener('keydown',e=>{const g=e.target.closest('.dot');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(g.dataset.id)}});
+
+const card=p=>{const i=stageOf(p.status),r=reacted(p),bb=isBB(p);
+  const more=links(p.official_links_more).map(u=>{const m=(p.official_links_more.split('|').find(x=>x.includes(u))||'').replace(u,'').trim().replace(/^\(|\)$/g,'');return `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(m||host(u))}</a> <span>(official)</span></li>`});
+  const srcs=[...more,...(/^https?:/.test(p.details_link||'')?[`<li><a href="${esc(p.details_link)}" target="_blank" rel="noopener">News report — ${esc(host(p.details_link))}</a></li>`]:[]),...links(p.opposition_sources).map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">Opposition response — ${esc(host(u))}</a></li>`),...links(p.other_sources).map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a></li>`)];
+  return `<article class="card" id="c-${esc(p.id)}"><div class="ch"><h3>${esc(p.name)}</h3><span class="pill ${i>=3?'p-done':i>=1?'p-cab':''}">${esc(p.status)}</span>${bb?'<span class="pill p-bb">Bangladesh Bank</span>':''}<span class="date">Latest step ${esc(fmt(p.latest_action_date))}</span></div>
+  <div class="cb"><dl><div><dt>What it does</dt><dd>${esc(p.summary)}</dd></div><div><dt>Who it affects</dt><dd>${esc(p.users)}</dd></div><div><dt>Latest step</dt><dd>${esc(p.latest_action)}</dd></div><div><dt>Ministry · type</dt><dd>${esc(p.ministry)} · ${esc(p.type)}</dd></div></dl>
+  <div class="opp${r?'':' none'}"><b>${r?'Opposition response — '+esc(p.opposition_parties):'Opposition response'}</b>${esc(p.opposition_feedback)}</div></div>
+  <div class="cf">${/^https?:/.test(p.official_link||'')?`<a class="btn" href="${esc(p.official_link)}" target="_blank" rel="noopener">Read the official text ↗</a><span class="offsrc">${esc(p.official_source)}</span>`:`<span class="nolaw"><b>Official text:</b> ${esc(p.official_source||'Not published yet')}</span>`}
+  <details class="src"><summary>Sources (${srcs.length}) · ${esc(p.reliability)}</summary><ul>${srcs.join('')}</ul></details></div></article>`};
+
+const list=()=>{const q=$('q').value.trim().toLowerCase(),f=$('fs').value,o=$('fo').value,so=$('so').value;
+  let rows=D.filter(p=>(area==='all'||areaOf(p)===area)&&(f===''||(f==='done'?stageOf(p.status)>=3:f==='pend'?stageOf(p.status)<3:stageOf(p.status)==+f))&&(o===''||(o==='y')===reacted(p))&&(!q||Object.values(p).join(' ').toLowerCase().includes(q)));
+  if(so==='old')rows.reverse();if(so==='az')rows.sort((a,b)=>a.name.localeCompare(b.name));
+  $('count').textContent=`${rows.length} of ${D.length} shown`;
+  $('list').innerHTML=rows.map(card).join('')||'<p class="sub">Nothing matches these filters.</p>'};
+
+const alist=()=>{const q=$('aq').value.trim().toLowerCase();const r=A.filter(a=>!q||(a.title+' '+a.act_no).toLowerCase().includes(q));
+  $('acount').textContent=`${r.length} of ${A.length}`;
+  $('actsl').innerHTML=r.map(a=>`<div class="act${a.tracked_as?' t':''}"><b>${esc(a.act_no)}</b><span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>${a.tracked_as?'<em>Covered above</em>':''}</span></div>`).join('')||'<p class="sub">No Act matches.</p>'};
+
+const render=data=>{DATA=data;
   D=data.policies.slice().sort((a,b)=>(b.latest_action_date||'').localeCompare(a.latest_action_date||''));
-  const n=D.length,done=D.filter(p=>stageOf(p.status)>=3).length,cab=D.filter(p=>[1,2].includes(stageOf(p.status))).length,opp=D.filter(reacted).length;
-  document.getElementById('finding').textContent=`${n} laws and policies since February — the opposition pushed back on ${opp}`;
-  document.getElementById('figs').innerHTML=[[n,'Tracked in total'],[done,'Passed, in force or being implemented'],[cab,'Approved by cabinet or before parliament'],[opp,'Drew an opposition reaction']].map(([v,l])=>`<div class="fg"><div class="num">${v}</div><span>${l}</span></div>`).join('');
-  document.getElementById('meta').textContent=`Last updated ${fmt(data.last_updated)} · coverage from ${fmt(data.coverage_start)}`;
-  document.getElementById('pipe').innerHTML=STAGES.map((st,i)=>{const items=D.filter(p=>stageOf(p.status)===i);return `<div class="stage"><h3>${st}<b class="num">${items.length}</b></h3><div class="chips">${items.map(p=>`<button class="chip${reacted(p)?' rx':''}" data-id="${esc(p.id)}">${esc(p.name)}<small>${esc(fmt(p.latest_action_date))}</small></button>`).join('')||'<span class="sub" style="font-size:13px">None yet</span>'}</div></div>`}).join('');
-  // months
-  const ms=[];const s=new Date(2026,1,1);const now=new Date();const last=data.last_updated?new Date(...data.last_updated.split('-').map((v,i)=>i==1?v-1:+v)):now;
-  for(let d=new Date(s);d<=last;d.setMonth(d.getMonth()+1))ms.push([d.getFullYear(),d.getMonth()]);
+  const n=D.length,done=D.filter(p=>stageOf(p.status)>=3).length,pend=D.filter(p=>[0,1,2].includes(stageOf(p.status))).length,opp=D.filter(reacted).length,off=D.filter(p=>/^https?:/.test(p.official_link||'')).length;
+  $('finding').textContent=`${n} laws and policies since February — the opposition pushed back on ${opp}`;
+  $('figs').innerHTML=[[n,'Tracked in total','',''],[done,'Passed, in force or being implemented','fs','done'],[pend,'Announced, at cabinet or before parliament','fs','pend'],[opp,'Drew an opposition response','fo','y'],[off,'With the official text linked','','']].map(([v,l,k,val])=>`<button class="fg" data-k="${k}" data-v="${val}"><span class="num">${v}</span><span>${l}</span></button>`).join('');
+  $('meta').textContent=`Last updated ${fmt(data.last_updated)} · coverage from ${fmt(data.coverage_start)}`;
+  $('fs').innerHTML='<option value="">All stages</option><option value="done">Passed or in force</option><option value="pend">Not yet passed</option>'+STAGES.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
+  $('lt').innerHTML=D.slice(0,6).map(p=>`<button class="lt" data-id="${esc(p.id)}"><time>${esc(fmt(p.latest_action_date))}</time><b>${esc(p.name)}</b><span>${esc(p.latest_action)}</span></button>`).join('');
+  const ms=[];const last=pd(data.last_updated)||new Date();for(let d=new Date(2026,1,1);d<=last;d.setMonth(d.getMonth()+1))ms.push([d.getFullYear(),d.getMonth()]);
   const cnt=ms.map(([y,m])=>{const k=`${y}-${String(m+1).padStart(2,'0')}`;const its=D.filter(p=>(p.first_action_date||'').startsWith(k));return [its.length,its.filter(reacted).length]});
   const mx=Math.max(1,...cnt.map(c=>c[0]));
-  document.getElementById('tl').innerHTML=cnt.map(([t,r])=>`<div class="mo"><div class="v">${t||''}</div><div class="bar" style="height:${t/mx*80}%"><div class="g" style="flex:${t-r}"></div><div class="r" style="flex:${r}"></div></div></div>`).join('');
-  document.getElementById('tll').innerHTML=ms.map(([y,m])=>`<span>${new Date(y,m,1).toLocaleDateString('en-GB',{month:'short'})}</span>`).join('');
-  // parties
+  $('tl').innerHTML=cnt.map(([t,r])=>`<div class="mo"><div class="v">${t||''}</div><div class="bar" style="height:${t/mx*80}%"><div class="g" style="flex:${t-r}"></div><div class="r" style="flex:${r}"></div></div></div>`).join('');
+  $('tll').innerHTML=ms.map(([y,m])=>`<span>${new Date(y,m,1).toLocaleDateString('en-GB',{month:'short'})}</span>`).join('');
   const P={};D.forEach(p=>(p.opposition_parties||'').split(/;|,/).map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(x=>x&&!/^none/i.test(x)).forEach(x=>{x=/11-party/i.test(x)?'11-party alliance (joint)':x;P[x]=(P[x]||0)+1}));
   const pa=Object.entries(P).sort((a,b)=>b[1]-a[1]).slice(0,6),pm=Math.max(1,...pa.map(x=>x[1]));
-  document.getElementById('parties').innerHTML=pa.map(([k,v])=>`<div><span>${esc(k)}</span><span class="tr"><span class="fl" style="display:block;width:${v/pm*100}%"></span></span><span class="n">${v}</span></div>`).join('');
-  const fs=document.getElementById('fs');fs.innerHTML='<option value="">All stages</option>'+STAGES.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
-  list();
+  $('parties').innerHTML=pa.map(([k,v])=>`<div><span>${esc(k)}</span><span class="tr"><span class="fl" style="width:${v/pm*100}%"></span></span><span class="n">${v}</span></div>`).join('');
   A=(data.acts_2026&&data.acts_2026.acts||[]).slice().sort((a,b)=>b.act_no-a.act_no);
-  if(data.acts_2026){document.getElementById('actsh').textContent=`All ${A.length} Acts passed by parliament in 2026`;document.getElementById('actsnote').innerHTML=`Official list from the <a href="${esc(data.acts_2026.source)}" target="_blank" rel="noopener">Laws of Bangladesh portal</a> (checked ${esc(fmt(data.acts_2026.checked))}). Tap any title for its full gazetted text; Acts covered in detail above are marked in green.`}
-  alist();
+  if(data.acts_2026){$('actsh').textContent=`All ${A.length} Acts passed by parliament in 2026`;$('actsnote').innerHTML=`Official list from the <a href="${esc(data.acts_2026.source)}" target="_blank" rel="noopener">Laws of Bangladesh portal</a> (checked ${esc(fmt(data.acts_2026.checked))}). Tap a title for its full gazetted text; Acts covered in detail above are marked in green.`}
+  chips();list();alist();draw();
 };
-let A=[];
-const alist=()=>{const q=document.getElementById('aq').value.trim().toLowerCase();const r=A.filter(a=>!q||(a.title+' '+a.act_no).toLowerCase().includes(q));
-  document.getElementById('acount').textContent=`${r.length} of ${A.length}`;
-  document.getElementById('acts').innerHTML=r.map(a=>`<div class="act${a.tracked_as?' t':''}"><b>${a.act_no}</b><span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>${a.tracked_as?`<em>Covered above</em>`:''}</span></div>`).join('')||'<p class="sub">No Act matches.</p>'};
-const list=()=>{
-  const q=document.getElementById('q').value.trim().toLowerCase(),f=document.getElementById('fs').value,o=document.getElementById('fo').value;
-  const rows=D.filter(p=>(f===''||stageOf(p.status)==+f)&&(o===''||(o==='y')===reacted(p))&&(!q||Object.values(p).join(' ').toLowerCase().includes(q)));
-  document.getElementById('count').textContent=`${rows.length} of ${D.length} shown`;
-  document.getElementById('list').innerHTML=rows.map(p=>{const i=stageOf(p.status),r=reacted(p);
-    const os=links(p.opposition_sources),ot=links(p.other_sources);
-    return `<article class="card" id="c-${esc(p.id)}"><header><h3>${esc(p.name)}</h3><span class="pill ${pillCls(i)}">${esc(p.status)}</span><span class="date">${esc(fmt(p.latest_action_date))}</span></header>
-    <dl><div><dt>What it does</dt><dd>${esc(p.summary)}</dd></div><div><dt>Who uses / is affected</dt><dd>${esc(p.users)}</dd></div><div><dt>Ministry · type</dt><dd>${esc(p.ministry)} · ${esc(p.type)}</dd></div><div><dt>Latest step</dt><dd>${esc(p.latest_action)}${p.first_action_date?` (first acted on ${esc(fmt(p.first_action_date))})`:''}</dd></div></dl>
-    <div class="opp${r?'':' none'}"><b>${r?'Opposition feedback — '+esc(p.opposition_parties):'Opposition feedback'}</b>${esc(p.opposition_feedback)}</div>
-    ${lawBox(p)}
-    <div class="src">${/^https?:/.test(p.details_link||'')?`<a href="${esc(p.details_link)}" target="_blank" rel="noopener"><b>News report</b></a>`:''}${os.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">Opposition: ${esc(host(u))}</a>`).join('')}${ot.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('')}<span>Reliability: ${esc(p.reliability)}</span></div></article>`}).join('')||'<p class="sub">Nothing matches these filters.</p>';
-};
-document.getElementById('aq').addEventListener('input',alist);
-['q','fs','fo'].forEach(id=>document.getElementById(id).addEventListener('input',list));
-document.getElementById('pipe').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
-  document.getElementById('q').value='';document.getElementById('fs').value='';document.getElementById('fo').value='';list();
-  const c=document.getElementById('c-'+b.dataset.id);if(!c)return;document.querySelectorAll('.card.hit').forEach(x=>x.classList.remove('hit'));c.classList.add('hit');c.scrollIntoView({behavior:'smooth',block:'start'})});
-fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(e=>{document.getElementById('meta').textContent='Could not load the data file ('+e.message+'). Please refresh.'});
+$('areas').addEventListener('click',e=>{const b=e.target.closest('.fchip');if(!b)return;area=b.dataset.a;chips();list()});
+['q','fs','fo','so'].forEach(id=>$(id).addEventListener('input',list));
+$('aq').addEventListener('input',alist);
+$('lt').addEventListener('click',e=>{const b=e.target.closest('.lt');if(b)go(b.dataset.id)});
+$('figs').addEventListener('click',e=>{const b=e.target.closest('.fg');if(!b)return;['q','fs','fo'].forEach(k=>$(k).value='');area='all';chips();if(b.dataset.k)$(b.dataset.k).value=b.dataset.v;list();
+  $('explore').scrollIntoView({behavior:'smooth'})});
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(e=>{$('meta').textContent='Could not load the data file ('+e.message+'). Please refresh.'});
 }
 </script>
 </body>
