@@ -1,7 +1,7 @@
 {
   "title": "BNP Government Laws & Policies Tracker",
   "coverage_start": "2026-02-17",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "notes": "Tracks laws, ordinances, bills, policies and major programmes proposed or approved by the BNP government (PM Tarique Rahman, sworn in 17 Feb 2026). Opposition = Jamaat-e-Islami-led 11-party alliance in parliament (incl. NCP, Khelafat Majlis) and other non-government parties. Opposition feedback is as reported in news or public posts; 'No opposition reaction found' means none was found in searches, not that none exists. Bangladesh Bank (the central bank) items are included because they set major economic policy; BB is legally a separate authority from the cabinet.",
   "policies": [
     {
@@ -1059,11 +1059,55 @@
       "other_sources": "https://thefinancialexpress.com.bd/national/new-pay-scale-takes-effect-from-july-1 | https://www.dhakatribune.com/bangladesh/418777/cabinet-approves-ninth-pay-scale-proposal | https://www.itvbd.com/amp/national/275254/",
       "reliability": "Multiple outlets (phase percentages differ slightly between the cabinet briefing and the gazette reports; gazette figures used)",
       "date_added": "2026-12-09"
+    },
+    {
+      "id": "P049",
+      "name": "Kalema Tayyeba display directive for government offices, educational institutions and missions abroad",
+      "type": "Government directive (Cabinet Division memorandum)",
+      "status": "In force",
+      "first_action_date": "2026-12-03",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Directive being implemented (e.g. Dhaka University notice of 6 Dec); NCP leader Nasiruddin Patwary criticised it and a PM's aide hit back on 9 Dec",
+      "ministry": "Cabinet Division (Prime Minister's directive)",
+      "users": "Heads of government, semi-government, autonomous and statutory bodies, public and private educational institutions, Bangladesh embassies and missions abroad; staff and visitors of all faiths",
+      "summary": "The Cabinet Division instructed heads of public offices, autonomous bodies, educational institutions and missions abroad to display the Kalema Tayyeba (Islamic declaration of faith) in Arabic in the most prominent place in their offices, following an attached sample design.",
+      "details_link": "https://bdnews24.com/bangladesh/2wwu3tt9bm",
+      "official_link": "",
+      "official_source": "Not found online — Cabinet Division memorandum dated 3 Dec 2026 (reference number not stated in reports; DU notice says the sample is downloadable from the Cabinet Division website)",
+      "official_links_more": "",
+      "opposition_feedback": "Jamaat-e-Islami (Assistant Secretary General Ahsanul Mahboob Zubair, statement 3 Dec 2026) welcomed the decision as commendable, while urging the government to show the same responsiveness on law and order, extortion, fuel and commodity prices. NCP leader Nasiruddin Patwary criticised it, saying faith need not be put on walls because it is held in the heart (reported 9 Dec 2026); the PM's political assistant Rashed Khan responded in a Facebook post asking whether this was NCP's official position (no NCP response reported). Context (non-party): the University Teachers' Network (statement 8 Dec 2026) demanded the circular's withdrawal, saying it promotes one religion's dominance, disregards the rights of people of other faiths and threatens communal harmony.",
+      "opposition_parties": "Jamaat-e-Islami (welcomed); NCP (Nasiruddin Patwary criticised)",
+      "opposition_sources": "https://unb.com.bd/category/Politics/jamaat-welcomes-govt-decision-to-display-kalema-tayyeba-in-offices/201947 | https://www.jugantor.com/politics/1196490 | https://tbsnews.net/bangla/bangladesh/news-details-576541",
+      "other_sources": "https://thefinancialexpress.com.bd/national/govt-orders-display-of-kalema-tayyeba-at-all-public-institutions | https://www.dhakatribune.com/bangladesh/campus1/426824/du-directs-all-offices-to-display-kalema-tayyeba | https://unb.com.bd/category/Bangladesh/pm-orders-display-of-kalema-tayyeba-at-govt-offices-educational-institutions-missions-abroad/201923",
+      "reliability": "Multiple outlets (Patwary's remark reported second-hand via Jugantor's account of Rashed Khan's Facebook post)",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "P050",
+      "name": "Bank locker (safe deposit locker) policy — BRPD-1 Circular No. 19/2026",
+      "type": "Banking regulation (Bangladesh Bank circular)",
+      "status": "Announced",
+      "first_action_date": "2026-12-08",
+      "latest_action_date": "2026-12-08",
+      "latest_action": "Circular issued; takes effect 1 Jan 2027",
+      "ministry": "Bangladesh Bank (central bank) — Banking Regulation and Policy Department-1",
+      "users": "Scheduled banks and their locker customers (including joint holders, nominees and heirs)",
+      "summary": "Sets uniform rules for bank safe deposit lockers from 1 Jan 2027: board-approved locker policies, first-come allocation with waiting lists, KYC, a ban on keeping cash, foreign currency, firearms, explosives or narcotics, rent caps (no rise within 3 years, 2 months' notice), deposits up to 3 years' rent, CCTV and SMS alerts, mandatory insurance, 30-working-day handover to nominees, and a legal process for inactive lockers with unclaimed contents sent to Bangladesh Bank after 10 years.",
+      "details_link": "https://www.tbsnews.net/bangla/Economy/news-details-576366",
+      "official_link": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+      "official_source": "Bangladesh Bank — BRPD-1 Circular No. 19, 8 Dec 2026, 'Formulation of policies for the operation of safe deposit lockers by banking companies' (Bangla only; listed on bb.org.bd circulars page, direct PDF link not retrieved)",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.amarsangbad.com/economy/news/367289",
+      "reliability": "Multiple outlets (issue date conflict: TBS and the BB circulars list say 8 Dec 2026; Amar Sangbad says 9 Dec)",
+      "date_added": "2026-12-10"
     }
   ],
   "acts_2026": {
     "source": "https://bdlaws.minlaw.gov.bd/volume-58.html",
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "note": "All Acts of 2026 listed on the official Laws of Bangladesh portal. Every 2026 Act was passed by the 13th Jatiya Sangsad; many ratify interim-government ordinances.",
     "acts": [
       {
