@@ -1,7 +1,7 @@
 {
   "title": "BNP Government Laws & Policies Tracker",
   "coverage_start": "2026-02-17",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "notes": "Tracks laws, ordinances, bills, policies and major programmes proposed or approved by the BNP government (PM Tarique Rahman, sworn in 17 Feb 2026). Opposition = Jamaat-e-Islami-led 11-party alliance in parliament (incl. NCP, Khelafat Majlis) and other non-government parties. Opposition feedback is as reported in news or public posts; 'No opposition reaction found' means none was found in searches, not that none exists. Bangladesh Bank (the central bank) items are included because they set major economic policy; BB is legally a separate authority from the cabinet.",
   "policies": [
     {
@@ -824,8 +824,8 @@
       "type": "Monetary policy (Bangladesh Bank)",
       "status": "In force",
       "first_action_date": "2026-06-30",
-      "latest_action_date": "2026-09-30",
-      "latest_action": "First quarterly MPS (Oct–Dec 2026) kept the repo rate at 9.5%",
+      "latest_action_date": "2026-12-13",
+      "latest_action": "Rate still 9.5%. At a 13 Dec 2026 meeting with bank chiefs chaired by Governor Md Mostaqur Rahman, BB signalled a possible further policy-rate cut (reported by The Daily Star citing bank CEOs, anonymously); no rate change decided yet",
       "ministry": "Bangladesh Bank (central bank) — Monetary Policy Department",
       "users": "Banks, borrowers, savers, businesses; everyone affected by inflation and interest rates",
       "summary": "MPS for Jul–Dec 2026 (30 Jun) kept the policy rate at 10% with a 7.5% inflation ceiling and 6.5% growth target; on 30 Jul the MPC cut it to 9.5%, the first easing in six years, and moved to quarterly policy statements (first one 30 Sep, rate held at 9.5%).",
@@ -836,7 +836,7 @@
       "opposition_feedback": "No opposition party statement found in news so far. (Context: economists questioned whether tight policy can work while BB keeps injecting liquidity into weak banks.)",
       "opposition_parties": "None found",
       "opposition_sources": "",
-      "other_sources": "https://www.thedailystar.net/business/news/bb-sticks-tight-monetary-policy-inflation-stays-high-4212646 | https://unb.com.bd/category/business/bb-unveils-first-quarterly-monetary-policy-keeps-policy-rate-unchanged-at-95/196649",
+      "other_sources": "https://www.thedailystar.net/business/news/bb-sticks-tight-monetary-policy-inflation-stays-high-4212646 | https://unb.com.bd/category/business/bb-unveils-first-quarterly-monetary-policy-keeps-policy-rate-unchanged-at-95/196649 | https://www.thedailystar.net/business/news/bb-signals-further-policy-rate-cut-boost-business-4360031",
       "reliability": "Multiple outlets",
       "date_added": "2026-12-06"
     },
@@ -1257,11 +1257,55 @@
       "other_sources": "https://thefinancialexpress.com.bd/economy/banks-asked-to-step-up-monitoring-to-ensure-repatriation-of-foreign-source-earnings | https://daily-sun.com/business/912675/banks-to-tighten-monitoring-of-residents-foreign-income",
       "reliability": "Multiple outlets",
       "date_added": "2026-12-13"
+    },
+    {
+      "id": "P058",
+      "name": "Re-admission fee ban & Financial Transparency and Accountability Policy for Private Educational Institutions, 2026",
+      "type": "Policy / ministry directive",
+      "status": "In force",
+      "first_action_date": "2026-02-18",
+      "latest_action_date": "2026-12-14",
+      "latest_action": "Reported 14 Dec 2026: the Education Ministry directed that public and private educational institutions may not charge re-admission fees to students moving up a class (directive date not stated); private institutions may still collect tuition under the Tuition Fee Policy 2024 and session charges under the 2027 admission policy",
+      "ministry": "Ministry of Education — Secondary and Higher Education Division / Directorate of Secondary and Higher Education (DSHE)",
+      "users": "Students and guardians; heads, teachers and governing bodies of public and private (incl. MPO-listed) schools and colleges",
+      "summary": "Bans re-admission fees at all public and private educational institutions and requires private institutions to collect fees only through banks or approved online gateways (e.g. Sonali Payment Gateway), keep all income and spending in designated bank accounts, and add no new fee heads without ministry approval. Violations can lead to action against heads/teachers, loss of MPO benefits or dissolution of governing bodies.",
+      "details_link": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
+      "official_link": "",
+      "official_source": "Not located on a government site this run — policy issued by the Secondary and Higher Education Division/DSHE in Feb 2026; Dec 2026 directive reported in news (reference number not stated)",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far. Context (non-party): Prothom Alo questioned whether the policy will actually stop schools from charging re-admission fees.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.deshrupantor.com/665846 | https://dailynewnation.com/?p=805266 | https://www.prothomalo.com/bangladesh/77ymjgcq7p | https://www.khoborsangjog.com/education/106488",
+      "reliability": "Multiple outlets (policy issue date conflicts: TBS says DSHE published it on 9 Feb, Desh Rupantor says 18 Feb 2026 — first_action_date approximate; date of the Dec 2026 directive not stated)",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "P059",
+      "name": "Bangladesh Bank eases conditions of sustainable/green refinance schemes (loan tenor up to 10 years)",
+      "type": "Central bank circular (Bangladesh Bank)",
+      "status": "In force",
+      "first_action_date": "2026-12-13",
+      "latest_action_date": "2026-12-13",
+      "latest_action": "Circular issued 13 Dec 2026 by the Sustainable Finance Department to all scheduled banks and finance companies, effective immediately",
+      "ministry": "Bangladesh Bank (central bank) — Sustainable Finance Department",
+      "users": "Scheduled banks and finance companies (incl. state-owned); borrowers in ICT, cottage/micro/small enterprises (CMS) and energy-efficiency projects",
+      "summary": "Raises the maximum tenor of refinance under sustainable/green schemes from 3 to 10 years, sets a 180-day application window after disbursement, standardises the debt-equity test, drops some technical/energy-audit report requirements (especially for loans under Tk 1 crore) and lets state-owned banks and eligible finance companies join all listed schemes.",
+      "details_link": "https://www.jugantor.com/economics/1198800",
+      "official_link": "",
+      "official_source": "Not yet located on bb.org.bd — Sustainable Finance Department circular of 13 Dec 2026 (circular number not stated in reports)",
+      "official_links_more": "",
+      "opposition_feedback": "No opposition party statement found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "",
+      "reliability": "Single outlet (Jugantor); interest rates not mentioned",
+      "date_added": "2026-12-14"
     }
   ],
   "acts_2026": {
     "source": "https://bdlaws.minlaw.gov.bd/volume-58.html",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "note": "All Acts of 2026 listed on the official Laws of Bangladesh portal. Every 2026 Act was passed by the 13th Jatiya Sangsad; many ratify interim-government ordinances.",
     "acts": [
       {
