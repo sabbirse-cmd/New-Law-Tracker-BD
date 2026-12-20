@@ -1,7 +1,7 @@
 {
  "title": "BNP Government Laws & Policies Tracker",
  "coverage_start": "2026-02-17",
- "last_updated": "2026-12-19",
+ "last_updated": "2026-12-20",
  "notes": "Tracks laws, ordinances, bills, policies and major programmes proposed or approved by the BNP government (PM Tarique Rahman, sworn in 17 Feb 2026). Opposition = Jamaat-e-Islami-led 11-party alliance in parliament (incl. NCP, Khelafat Majlis) and other non-government parties. Opposition feedback is as reported in news or public posts; 'No opposition reaction found' means none was found in searches, not that none exists. Bangladesh Bank (the central bank) items are included because they set major economic policy; BB is legally a separate authority from the cabinet.",
  "policies": [
   {
@@ -1218,10 +1218,10 @@
    "id": "P056",
    "name": "Universal stipends for all girls in Classes 6–12 (PM's Education Assistance Trust) — plus bicycles for top-ranked girls",
    "type": "Programme",
-   "status": "Being implemented — application/data entry under way (deadlines 14 and 20 Dec 2026)",
+   "status": "Being implemented — formal inauguration by the PM scheduled for 30 Dec 2026",
    "first_action_date": "2026-11-18",
-   "latest_action_date": "2026-12-12",
-   "latest_action": "PM's adviser Mahdi Amin said on 11 Dec that over 7.3 million girls in Classes 6–12 will get stipends; on 12 Dec the Education Ministry asked TV channels to run notices on application deadlines (degree/Fazil by 14 Dec, Classes 6–12 by 20 Dec). On 8 Dec he also announced bicycles for girls placing 1st–3rd in annual exams.",
+   "latest_action_date": "2026-12-19",
+   "latest_action": "Education Minister A N M Ehsanul Hoque Milon said on 19 Dec 2026 that preparations are complete for the expanded Integrated Stipend Program — all girls and 40% of boys from Class 6 to 12 plus degree (pass)/equivalent level, about one crore (10 million) students this fiscal year — and that PM Tarique Rahman is scheduled to formally inaugurate it on 30 Dec 2026. Earlier: on 12 Dec the Education Ministry announced application deadlines (degree/Fazil by 14 Dec, Classes 6–12 by 20 Dec).",
    "ministry": "Ministry of Education — Prime Minister's Education Assistance Trust",
    "users": "Female students in Classes 6–12 at general schools, colleges and madrasas (100% coverage); at least 40% of poor/meritorious male students at Class 11 and degree (pass)/Fazil level; guardians receiving G2P payments",
    "summary": "The government is extending stipends to all girls from Class 6 to 12 (about 7.3 million students) and to a share of boys at higher secondary and degree (pass)/Fazil level, paid directly to bank or mobile accounts through the PM's Education Assistance Trust, with the PM's approval. Stipend amounts were not stated in the reports reviewed.",
@@ -1232,8 +1232,8 @@
    "opposition_feedback": "No opposition party statement found in news so far.",
    "opposition_parties": "None found",
    "opposition_sources": "",
-   "other_sources": "https://thefinancialexpress.com.bd/education/over-73m-female-students-to-receive-stipends-from-class-vi-to-xii-mahdi | https://www.jugantor.com/national/1198095 | https://www.risingbd.com/education/news/672197 | https://www.dhakatribune.com/bangladesh/education/427006/mahdi-amin-govt-to-give-bicycles-to",
-   "reliability": "Multiple outlets (stipend amounts not stated)",
+   "other_sources": "https://thefinancialexpress.com.bd/education/over-73m-female-students-to-receive-stipends-from-class-vi-to-xii-mahdi | https://www.jugantor.com/national/1198095 | https://www.risingbd.com/education/news/672197 | https://www.dhakatribune.com/bangladesh/education/427006/mahdi-amin-govt-to-give-bicycles-to | https://www.dhakatribune.com/bangladesh/428019/milon-preparations-complete-to-provide-stipends",
+   "reliability": "Multiple outlets (stipend amounts not stated; total coverage reported as about 7.3 million girls on 11 Dec and about one crore students overall on 19 Dec)",
    "date_added": "2026-12-13"
   },
   {
@@ -1543,11 +1543,55 @@
    "other_sources": "https://www.prothomalo.com/bangladesh/askovj1ln4",
    "reliability": "Multiple outlets (Daily Star, Prothom Alo) — Prothom Alo (13 Dec) described the 7-day rule as a proposal; Daily Star (18 Dec) reports a commission decision pending ministry approval",
    "date_added": "2026-12-19"
+  },
+  {
+   "id": "P071",
+   "name": "Sundarbans wildlife sanctuary boundaries revised — about 21,300 ha removed from the Sundarbans East Wildlife Sanctuary",
+   "type": "Gazette notification (protected-area boundary change)",
+   "status": "In force — gazette notification issued (approx. 13 Dec 2026)",
+   "first_action_date": "2026-12-12",
+   "latest_action_date": "2026-12-15",
+   "latest_action": "State Minister Shaikh Faridul Islam announced the change at a meeting in Sharankhola (Saturday, approx. 12 Dec 2026); the Ministry's Forest-2 Wing issued the gazette notification shortly after (reported as Sunday, approx. 13 Dec — one column dates it to a Tuesday). Compartments 1 and 2 of the East Sanctuary (Sharankhola Range Office to Supati Station) were removed, reducing it from 122,920.90 ha to 101,620.90 ha; total Sundarbans sanctuary area falls from 317,950.08 ha to 296,650.08 ha.",
+   "ministry": "Ministry of Environment, Forest and Climate Change — Forest-2 Wing / Forest Department",
+   "users": "Forest-dependent communities (fishers, crab and resource collectors) in Bagerhat/Sharankhola; tourists and tour operators (Alibanda eco-tourism centre fee falls from Tk 370 to under Tk 50); Forest Department; wildlife",
+   "summary": "The government removed about 21,300 hectares (about 7% of total sanctuary area) from the Sundarbans East Wildlife Sanctuary, saying it will create livelihood and tourism opportunities. The area stays reserved forest, and resource collection there will require Forest Department permits.",
+   "details_link": "https://en.prothomalo.com/environment/fqwlqr2qyt",
+   "official_link": "",
+   "official_source": "Not yet located — gazette notification reported in news; not found on moef.gov.bd / dpp.gov.bd this run",
+   "official_links_more": "",
+   "opposition_feedback": "No opposition party statement found in news so far. Context (non-party): BELA chief executive Syeda Rizwana Hasan said the decision was taken without broad consultation or a study of its biodiversity impact; WildTeam chief Prof. Md Anwarul Islam called it unacceptable; Bangladesh Paribesh Andolon (BAPA) on 15 Dec called it alarming and shortsighted and issued six demands, including withdrawing the decision, restoring the 2017 boundaries and publishing the studies and consultations behind it. A Financial Express column (17 Dec) argued there is no justification for the cut and urged a year-long expert review; Prothom Alo also ran an editorial urging priority for the Sundarbans' ecology.",
+   "opposition_parties": "None found",
+   "opposition_sources": "",
+   "other_sources": "https://bangla.bdnews24.com/bangladesh/7vfhj1w6u2 | https://www.publichealth24.com/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%86/ | https://thefinancialexpress.com.bd/columns/no-justification-for-reducing-sundarbans-wildlife-sanctuary | https://www.prothomalo.com/opinion/editorial/7sjnxkc62x",
+   "reliability": "Multiple outlets (Prothom Alo, bdnews24, Financial Express) — gazette date approximate: Prothom Alo says Sunday (approx. 13 Dec), FE column says Tuesday",
+   "date_added": "2026-12-20"
+  },
+  {
+   "id": "P072",
+   "name": "NBR separation — new bill to split revenue policy and revenue management (time-bound action plan)",
+   "type": "Bill (in preparation) / reform action plan",
+   "status": "In progress — bill being prepared; Finance Minister set a 31 Dec 2026 deadline for approval",
+   "first_action_date": "2026-12-14",
+   "latest_action_date": "2026-12-14",
+   "latest_action": "The Coordination Council on Fiscal, Monetary and Exchange Rate Policies, chaired by Finance Minister Amir Khosru Mahmud Chowdhury (meeting approx. 14 Dec 2026), decided on a time-bound action plan to separate the NBR, speed up ADP implementation and boost private-sector credit. The minister ordered the NBR separation bill approved by 31 Dec; the Finance Secretary said it would be presented by 15 Jan 2027 — the minutes are to settle which date applies.",
+   "ministry": "Ministry of Finance — Finance Division / Internal Resources Division (NBR)",
+   "users": "NBR tax and customs officials; taxpayers and businesses; Finance Ministry",
+   "summary": "After letting the interim government's Revenue Policy and Revenue Management Ordinance 2025 lapse in April 2026, the government now plans a fresh bill to separate revenue policy-making from tax administration, with a deadline set at the December coordination council meeting.",
+   "details_link": "https://www.thedailystar.net/news/bangladesh/news/govt-moves-end-deadlock-sets-deadline-4363701",
+   "official_link": "",
+   "official_source": "Not yet published — bill under preparation",
+   "official_links_more": "",
+   "opposition_feedback": "No opposition party statement found in news so far. Context (non-party, April 2026): former NBR chairman Mohammad Abdul Majid hoped the reform would continue and BUILD's Abul Kasem Khan said backtracking on it would be wrong, when the earlier ordinance was allowed to lapse.",
+   "opposition_parties": "None found",
+   "opposition_sources": "",
+   "other_sources": "https://en.prothomalo.com/business/mxqez6a1qp",
+   "reliability": "Single outlet (Daily Star) for the December deadline; deadline itself disputed (31 Dec vs 15 Jan)",
+   "date_added": "2026-12-20"
   }
  ],
  "acts_2026": {
   "source": "https://bdlaws.minlaw.gov.bd/volume-58.html",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "note": "All Acts of 2026 listed on the official Laws of Bangladesh portal. Every 2026 Act was passed by the 13th Jatiya Sangsad; many ratify interim-government ordinances.",
   "acts": [
    {
