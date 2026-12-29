@@ -1,7 +1,7 @@
 {
   "title": "BNP Government Laws & Policies Tracker",
   "coverage_start": "2026-02-17",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "notes": "Tracks laws, ordinances, bills, policies and major programmes proposed or approved by the BNP government (PM Tarique Rahman, sworn in 17 Feb 2026). Opposition = Jamaat-e-Islami-led 11-party alliance in parliament (incl. NCP, Khelafat Majlis) and other non-government parties. Opposition feedback is as reported in news or public posts; 'No opposition reaction found' means none was found in searches, not that none exists. Bangladesh Bank (the central bank) items are included because they set major economic policy; BB is legally a separate authority from the cabinet.",
   "policies": [
     {
@@ -2115,11 +2115,55 @@
       "other_sources": "https://www.bssnews.net/business/460096 | https://www.dhakatribune.com/business/428203/over-two-dozen-banks-suspend-or-limit-digital",
       "reliability": "Multiple outlets",
       "date_added": "2026-12-28"
+    },
+    {
+      "id": "P097",
+      "name": "Bangladesh Bank allows write-off of defaulted loans above Tk 5 lakh without first filing a case while courts are closed (case to be filed within 30 days of reopening)",
+      "type": "Banking regulation (Bangladesh Bank directive)",
+      "status": "In force — directive issued 28 Dec 2026 to all scheduled banks",
+      "first_action_date": "2026-12-28",
+      "latest_action_date": "2026-12-28",
+      "latest_action": "On 28 Dec 2026 Bangladesh Bank told the MDs/CEOs of all scheduled banks that, while courts are closed (usually the first 15 days of June and last 15 days of December), loans above Tk 5 lakh already identified and prepared for write-off may be written off without first filing a Money Loan Court case, provided a case is filed within 30 days of courts reopening; from next year banks must take legal action before court closures. Issued at the request of the Association of Bankers, Bangladesh (ABB).",
+      "ministry": "Bangladesh Bank (central bank) — department Not stated",
+      "users": "Scheduled banks cleaning up year-end balance sheets; defaulting borrowers (who remain liable for written-off loans)",
+      "summary": "A year-end relaxation letting banks write off large bad loans during court vacations and sue the borrowers afterwards, instead of having to file the case first. Written-off loans stay recoverable and need 100% provisioning.",
+      "details_link": "https://www.thedailystar.net/business/economy/news/bb-eases-rules-help-banks-clean-books-4372266",
+      "opposition_feedback": "No opposition party statement found in news so far. (Context, non-party: Mutual Trust Bank MD Syed Mahbubur Rahman, a former ABB chairman, welcomed it, saying write-off is international practice and banks must clean up books by December.)",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://www.prothomalo.com/business/bank/9v7r4353om | https://bangla.thedailystar.net/economy/news-3994316",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-29",
+      "official_link": "",
+      "official_source": "Not yet published on bb.org.bd — directive conveyed by letter to bank MDs/CEOs (28 Dec 2026); circular/letter number not reported",
+      "official_links_more": ""
+    },
+    {
+      "id": "P098",
+      "name": "Bangladesh Bank tightens Shariah governance rules for Islamic banks — technical (non-Shariah) expert on Shariah Supervisory Committees, monthly investment checks, dedicated budget/secretariat",
+      "type": "Banking regulation (Bangladesh Bank circular)",
+      "status": "In force — circular issued 2 Dec 2026",
+      "first_action_date": "2026-12-02",
+      "latest_action_date": "2026-12-02",
+      "latest_action": "On 2 Dec 2026 BB's Islamic Banking Regulation and Policy Department issued a circular requiring each Islamic bank's Shariah Supervisory Committee (SSC) to include a technical member with at least 10 years' Islamic banking experience (no vote on Shariah matters), at least one monthly random inspection of an investment, SSC approval for new products, a dedicated Shariah secretariat and annual budget, and SSC/board-audit-committee NOCs for heads of Shariah units; unresolved Shariah disputes go to BB for a final ruling.",
+      "ministry": "Bangladesh Bank (central bank) — Islamic Banking Regulation and Policy Department",
+      "users": "Full-fledged Islamic banks and Islamic banking windows, their boards and Shariah committees; depositors and investment clients",
+      "summary": "Makes Shariah Supervisory Committees formal governance bodies with technical expertise, budgets and inspection duties, and gives Bangladesh Bank the final say on unresolved Shariah disputes.",
+      "details_link": "https://unb.com.bd/category/Business/bb-mandates-technical-member-with-10-years-experience-on-islamic-bank-shariah-panels-expands-investment-oversight/201861",
+      "opposition_feedback": "No opposition party statement found in news so far.",
+      "opposition_parties": "None found",
+      "opposition_sources": "",
+      "other_sources": "https://observerbd.com/news/610547 | https://bangla.bdnews24.com/business/8600ag19dl",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-29",
+      "official_link": "",
+      "official_source": "Not yet located on bb.org.bd — IBRPD circular of 2 Dec 2026; circular number not reported",
+      "official_links_more": ""
     }
   ],
   "acts_2026": {
     "source": "https://bdlaws.minlaw.gov.bd/volume-58.html",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "note": "All Acts of 2026 listed on the official Laws of Bangladesh portal. Every 2026 Act was passed by the 13th Jatiya Sangsad; many ratify interim-government ordinances.",
     "acts": [
       {
